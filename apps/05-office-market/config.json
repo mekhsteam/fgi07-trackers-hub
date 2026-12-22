@@ -1,0 +1,930 @@
+{
+  "slug": "office-market",
+  "brand": {
+    "title": "ОфисМаркет",
+    "headline": "Интернет-магазин офисных товаров для компаний",
+    "tagline": "Каталог, корзина, личный кабинет с историей заказов и отчётами. Демо-версия MVP: покупатель и менеджер видят разные кабинеты.",
+    "login_points": [
+      "Каталог с поиском, категориями и остатками",
+      "Корзина и оформление заказа в несколько кликов",
+      "Личный кабинет: история, статусы и отчёт за период",
+      "Панель менеджера: товары, цены и обработка заказов"
+    ],
+    "primary": "#0369A1",
+    "primaryRgb": "3,105,161",
+    "primaryDark": "#075985",
+    "accent": "#38BDF8",
+    "logoIcon": "cart"
+  },
+  "app": {
+    "title": "ОфисМаркет · магазин для компаний",
+    "short": "каталог, заказы, отчёты",
+    "tagline": "Офисные товары для компаний: каталог, заказы и отчёты",
+    "item_kind": "order",
+    "item_noun": "Заказ",
+    "labels": {
+      "dashboard": "Обзор",
+      "catalog": "Каталог",
+      "orders": "Заказы"
+    },
+    "features": {
+      "dashboard": true,
+      "board": false,
+      "list": false,
+      "weeks": false,
+      "products": false,
+      "catalog": true,
+      "orders": true,
+      "cart": true,
+      "warehouse": false,
+      "moves": false,
+      "reports": true,
+      "prices": false,
+      "import": false,
+      "team": true,
+      "settings": false
+    },
+    "statuses": [
+      {
+        "id": "new",
+        "label": "Новый",
+        "color": "#2563eb"
+      },
+      {
+        "id": "accepted",
+        "label": "Принят",
+        "color": "#0d9488"
+      },
+      {
+        "id": "packing",
+        "label": "Собирается",
+        "color": "#d97706"
+      },
+      {
+        "id": "delivering",
+        "label": "Доставляется",
+        "color": "#7c3aed"
+      },
+      {
+        "id": "done",
+        "label": "Доставлен",
+        "color": "#16a34a"
+      },
+      {
+        "id": "canceled",
+        "label": "Отменён",
+        "color": "#dc2626"
+      }
+    ],
+    "priorities": [
+      {
+        "id": "medium",
+        "label": "Обычный",
+        "color": "#64748b"
+      }
+    ],
+    "cancel_statuses": [
+      "canceled"
+    ],
+    "done_statuses": [
+      "done"
+    ],
+    "dashboard": [
+      "order_stats",
+      "quick_catalog",
+      "recent_orders",
+      "activity"
+    ],
+    "default_theme": "light",
+    "theme_toggle": true,
+    "board_filters": [],
+    "company": "ООО «ОфисМаркет»"
+  },
+  "roles": {
+    "admin": {
+      "label": "Администратор",
+      "can": [
+        "*"
+      ]
+    },
+    "manager": {
+      "label": "Менеджер",
+      "can": [
+        "view.all",
+        "item.create",
+        "item.move",
+        "item.edit",
+        "item.edit.any",
+        "catalog.manage",
+        "comment",
+        "export"
+      ]
+    },
+    "buyer": {
+      "label": "Покупатель",
+      "can": [
+        "comment"
+      ],
+      "can_order": true
+    }
+  },
+  "demo_accounts": [
+    {
+      "name": "Марина Соколова",
+      "email": "admin@office.demo",
+      "password": "demo1234",
+      "role": "admin",
+      "title": "все права"
+    },
+    {
+      "name": "Игорь Лебедев",
+      "email": "manager@office.demo",
+      "password": "demo1234",
+      "role": "manager",
+      "title": "заказы и товары"
+    },
+    {
+      "name": "Екатерина Волкова",
+      "email": "buyer@office.demo",
+      "password": "demo1234",
+      "role": "buyer",
+      "title": "ООО «Альфа-Сервис»"
+    }
+  ],
+  "seed": {
+    "users": [
+      {
+        "name": "Марина Соколова",
+        "email": "admin@office.demo",
+        "password": "demo1234",
+        "role": "admin",
+        "title": "все права",
+        "color": "#0369A1"
+      },
+      {
+        "name": "Игорь Лебедев",
+        "email": "manager@office.demo",
+        "password": "demo1234",
+        "role": "manager",
+        "title": "заказы и товары",
+        "color": "#0D9488"
+      },
+      {
+        "name": "Екатерина Волкова",
+        "email": "buyer@office.demo",
+        "password": "demo1234",
+        "role": "buyer",
+        "title": "офис-менеджер",
+        "color": "#D97706"
+      },
+      {
+        "name": "Артём Никитин",
+        "email": "buyer2@office.demo",
+        "password": "demo1234",
+        "role": "buyer",
+        "title": "снабженец",
+        "color": "#DB2777"
+      }
+    ],
+    "projects": [],
+    "items": [
+      {
+        "title": "Заказ №1001",
+        "description": "Доставка до офиса, будни до 17:00.",
+        "status": "done",
+        "priority": "medium",
+        "assignee_email": "manager@office.demo",
+        "author_email": "buyer@office.demo",
+        "client_email": "buyer@office.demo",
+        "amount": 9550.0,
+        "created_days_ago": 26,
+        "created_hours_ago": 0,
+        "meta": {
+          "lines": [
+            {
+              "product_id": 1,
+              "sku": "OF-BUM-A4",
+              "name": "Бумага офисная А4 500 л., 80 г/м²",
+              "unit": "пач",
+              "qty": 10,
+              "price": 399,
+              "sum": 3990
+            },
+            {
+              "product_id": 3,
+              "sku": "OF-CAR-BK",
+              "name": "Картридж лазерный чёрный (аналог HP 85A)",
+              "unit": "шт",
+              "qty": 2,
+              "price": 2190,
+              "sum": 4380
+            },
+            {
+              "product_id": 5,
+              "sku": "OF-PEN-BL",
+              "name": "Ручка шариковая синяя (уп. 50 шт.)",
+              "unit": "упак",
+              "qty": 2,
+              "price": 590,
+              "sum": 1180
+            }
+          ],
+          "total": 9550.0
+        }
+      },
+      {
+        "title": "Заказ №1002",
+        "description": "",
+        "status": "done",
+        "priority": "medium",
+        "assignee_email": "manager@office.demo",
+        "author_email": "buyer@office.demo",
+        "client_email": "buyer@office.demo",
+        "amount": 5250.0,
+        "created_days_ago": 21,
+        "created_hours_ago": 0,
+        "meta": {
+          "lines": [
+            {
+              "product_id": 9,
+              "sku": "OF-FOLDER",
+              "name": "Папка-регистратор 75 мм, синяя",
+              "unit": "шт",
+              "qty": 20,
+              "price": 175,
+              "sum": 3500
+            },
+            {
+              "product_id": 10,
+              "sku": "OF-FILE",
+              "name": "Файл-вкладыш А4 (уп. 100 шт.)",
+              "unit": "упак",
+              "qty": 5,
+              "price": 260,
+              "sum": 1300
+            },
+            {
+              "product_id": 16,
+              "sku": "OF-CLIP",
+              "name": "Скрепки 28 мм (уп. 100 шт.)",
+              "unit": "упак",
+              "qty": 10,
+              "price": 45,
+              "sum": 450
+            }
+          ],
+          "total": 5250.0
+        }
+      },
+      {
+        "title": "Заказ №1003",
+        "description": "",
+        "status": "done",
+        "priority": "medium",
+        "assignee_email": "manager@office.demo",
+        "author_email": "buyer@office.demo",
+        "client_email": "buyer@office.demo",
+        "amount": 6240.0,
+        "created_days_ago": 14,
+        "created_hours_ago": 0,
+        "meta": {
+          "lines": [
+            {
+              "product_id": 3,
+              "sku": "OF-CAR-BK",
+              "name": "Картридж лазерный чёрный (аналог HP 85A)",
+              "unit": "шт",
+              "qty": 1,
+              "price": 2190,
+              "sum": 2190
+            },
+            {
+              "product_id": 4,
+              "sku": "OF-CAR-CL",
+              "name": "Картридж лазерный цветной (аналог HP 131A)",
+              "unit": "шт",
+              "qty": 1,
+              "price": 2890,
+              "sum": 2890
+            },
+            {
+              "product_id": 12,
+              "sku": "OF-STAPLES",
+              "name": "Скобы для степлера №24/6 (уп. 1000 шт.)",
+              "unit": "упак",
+              "qty": 10,
+              "price": 65,
+              "sum": 650
+            },
+            {
+              "product_id": 15,
+              "sku": "OF-TAPE",
+              "name": "Скотч канцелярский 48 мм × 66 м",
+              "unit": "шт",
+              "qty": 6,
+              "price": 85,
+              "sum": 510
+            }
+          ],
+          "total": 6240.0
+        }
+      },
+      {
+        "title": "Заказ №1004",
+        "description": "Курьер, пропуск на въезд заказан.",
+        "status": "delivering",
+        "priority": "medium",
+        "assignee_email": "manager@office.demo",
+        "author_email": "buyer@office.demo",
+        "client_email": "buyer@office.demo",
+        "amount": 7935.0,
+        "created_days_ago": 4,
+        "created_hours_ago": 0,
+        "meta": {
+          "lines": [
+            {
+              "product_id": 1,
+              "sku": "OF-BUM-A4",
+              "name": "Бумага офисная А4 500 л., 80 г/м²",
+              "unit": "пач",
+              "qty": 15,
+              "price": 399,
+              "sum": 5985
+            },
+            {
+              "product_id": 8,
+              "sku": "OF-NOTE-A5",
+              "name": "Блокнот А5 на пружине, 80 л.",
+              "unit": "шт",
+              "qty": 10,
+              "price": 195,
+              "sum": 1950
+            }
+          ],
+          "total": 7935.0
+        }
+      },
+      {
+        "title": "Заказ №1005",
+        "description": "Оплата по счёту, счёт оплачен.",
+        "status": "packing",
+        "priority": "medium",
+        "assignee_email": "manager@office.demo",
+        "author_email": "buyer@office.demo",
+        "client_email": "buyer@office.demo",
+        "amount": 3575.0,
+        "created_days_ago": 1,
+        "created_hours_ago": 0,
+        "meta": {
+          "lines": [
+            {
+              "product_id": 13,
+              "sku": "OF-CALC",
+              "name": "Калькулятор настольный 12 разрядов",
+              "unit": "шт",
+              "qty": 2,
+              "price": 890,
+              "sum": 1780
+            },
+            {
+              "product_id": 11,
+              "sku": "OF-STAPLER",
+              "name": "Степлер офисный №24/6",
+              "unit": "шт",
+              "qty": 3,
+              "price": 490,
+              "sum": 1470
+            },
+            {
+              "product_id": 12,
+              "sku": "OF-STAPLES",
+              "name": "Скобы для степлера №24/6 (уп. 1000 шт.)",
+              "unit": "упак",
+              "qty": 5,
+              "price": 65,
+              "sum": 325
+            }
+          ],
+          "total": 3575.0
+        }
+      },
+      {
+        "title": "Заказ №1006",
+        "description": "Нужны к четвергу.",
+        "status": "new",
+        "priority": "medium",
+        "assignee_email": "manager@office.demo",
+        "author_email": "buyer@office.demo",
+        "client_email": "buyer@office.demo",
+        "amount": 3816.0,
+        "created_days_ago": 0,
+        "created_hours_ago": 4,
+        "meta": {
+          "lines": [
+            {
+              "product_id": 2,
+              "sku": "OF-BUM-A3",
+              "name": "Бумага офисная А3 500 л., 80 г/м²",
+              "unit": "пач",
+              "qty": 4,
+              "price": 799,
+              "sum": 3196
+            },
+            {
+              "product_id": 6,
+              "sku": "OF-PEN-RD",
+              "name": "Ручка шариковая красная (уп. 50 шт.)",
+              "unit": "упак",
+              "qty": 1,
+              "price": 620,
+              "sum": 620
+            }
+          ],
+          "total": 3816.0
+        }
+      },
+      {
+        "title": "Заказ №1007",
+        "description": "Отменили: заказали у другого поставщика.",
+        "status": "canceled",
+        "priority": "medium",
+        "assignee_email": "manager@office.demo",
+        "author_email": "buyer@office.demo",
+        "client_email": "buyer@office.demo",
+        "amount": 700.0,
+        "created_days_ago": 9,
+        "created_hours_ago": 0,
+        "meta": {
+          "lines": [
+            {
+              "product_id": 14,
+              "sku": "OF-CLEAN",
+              "name": "Средство для чистки оргтехники, 250 мл",
+              "unit": "шт",
+              "qty": 2,
+              "price": 350,
+              "sum": 700
+            }
+          ],
+          "total": 700.0
+        }
+      },
+      {
+        "title": "Заказ №1008",
+        "description": "",
+        "status": "done",
+        "priority": "medium",
+        "assignee_email": "manager@office.demo",
+        "author_email": "buyer2@office.demo",
+        "client_email": "buyer2@office.demo",
+        "amount": 8830.0,
+        "created_days_ago": 18,
+        "created_hours_ago": 0,
+        "meta": {
+          "lines": [
+            {
+              "product_id": 1,
+              "sku": "OF-BUM-A4",
+              "name": "Бумага офисная А4 500 л., 80 г/м²",
+              "unit": "пач",
+              "qty": 20,
+              "price": 399,
+              "sum": 7980
+            },
+            {
+              "product_id": 15,
+              "sku": "OF-TAPE",
+              "name": "Скотч канцелярский 48 мм × 66 м",
+              "unit": "шт",
+              "qty": 10,
+              "price": 85,
+              "sum": 850
+            }
+          ],
+          "total": 8830.0
+        }
+      },
+      {
+        "title": "Заказ №1009",
+        "description": "",
+        "status": "accepted",
+        "priority": "medium",
+        "assignee_email": "manager@office.demo",
+        "author_email": "buyer2@office.demo",
+        "client_email": "buyer2@office.demo",
+        "amount": 8340.0,
+        "created_days_ago": 3,
+        "created_hours_ago": 0,
+        "meta": {
+          "lines": [
+            {
+              "product_id": 3,
+              "sku": "OF-CAR-BK",
+              "name": "Картридж лазерный чёрный (аналог HP 85A)",
+              "unit": "шт",
+              "qty": 3,
+              "price": 2190,
+              "sum": 6570
+            },
+            {
+              "product_id": 5,
+              "sku": "OF-PEN-BL",
+              "name": "Ручка шариковая синяя (уп. 50 шт.)",
+              "unit": "упак",
+              "qty": 3,
+              "price": 590,
+              "sum": 1770
+            }
+          ],
+          "total": 8340.0
+        }
+      },
+      {
+        "title": "Заказ №1010",
+        "description": "Самовывоз со склада.",
+        "status": "packing",
+        "priority": "medium",
+        "assignee_email": "manager@office.demo",
+        "author_email": "buyer2@office.demo",
+        "client_email": "buyer2@office.demo",
+        "amount": 10280.0,
+        "created_days_ago": 0,
+        "created_hours_ago": 12,
+        "meta": {
+          "lines": [
+            {
+              "product_id": 9,
+              "sku": "OF-FOLDER",
+              "name": "Папка-регистратор 75 мм, синяя",
+              "unit": "шт",
+              "qty": 40,
+              "price": 175,
+              "sum": 7000
+            },
+            {
+              "product_id": 10,
+              "sku": "OF-FILE",
+              "name": "Файл-вкладыш А4 (уп. 100 шт.)",
+              "unit": "упак",
+              "qty": 8,
+              "price": 260,
+              "sum": 2080
+            },
+            {
+              "product_id": 7,
+              "sku": "OF-MARK",
+              "name": "Маркер текстовый, набор 4 цвета",
+              "unit": "набор",
+              "qty": 5,
+              "price": 240,
+              "sum": 1200
+            }
+          ],
+          "total": 10280.0
+        }
+      },
+      {
+        "title": "Заказ №1011",
+        "description": "Клиент передумал, выбрал другую модель.",
+        "status": "canceled",
+        "priority": "medium",
+        "assignee_email": "manager@office.demo",
+        "author_email": "buyer2@office.demo",
+        "client_email": "buyer2@office.demo",
+        "amount": 890.0,
+        "created_days_ago": 11,
+        "created_hours_ago": 0,
+        "meta": {
+          "lines": [
+            {
+              "product_id": 13,
+              "sku": "OF-CALC",
+              "name": "Калькулятор настольный 12 разрядов",
+              "unit": "шт",
+              "qty": 1,
+              "price": 890,
+              "sum": 890
+            }
+          ],
+          "total": 890.0
+        }
+      }
+    ],
+    "comments": [
+      {
+        "item_title": "Заказ №1005",
+        "user_email": "manager@office.demo",
+        "text": "Собираем заказ, калькуляторы в наличии. Передадим курьеру завтра утром.",
+        "hours_ago": 8
+      },
+      {
+        "item_title": "Заказ №1005",
+        "user_email": "buyer@office.demo",
+        "text": "Спасибо! Принимаем до 11:00.",
+        "hours_ago": 7
+      },
+      {
+        "item_title": "Заказ №1004",
+        "user_email": "buyer@office.demo",
+        "text": "Подскажите, во сколько примерно будет доставка?",
+        "hours_ago": 30
+      },
+      {
+        "item_title": "Заказ №1004",
+        "user_email": "manager@office.demo",
+        "text": "Курьер планирует на 14:00–16:00, за час доставит уведомление.",
+        "hours_ago": 28
+      },
+      {
+        "item_title": "Заказ №1006",
+        "user_email": "manager@office.demo",
+        "text": "Принял заказ, подтверждаю наличие бумаги А3.",
+        "hours_ago": 3
+      }
+    ],
+    "kb": [],
+    "catalog": [
+      {
+        "sku": "OF-BUM-A4",
+        "name": "Бумага офисная А4 500 л., 80 г/м²",
+        "category": "Бумага",
+        "unit": "пач",
+        "stock": 320,
+        "base_price": 399,
+        "description": "Офисная бумага для печати и копирования",
+        "min_stock": 40,
+        "location": "",
+        "reserved": 0
+      },
+      {
+        "sku": "OF-BUM-A3",
+        "name": "Бумага офисная А3 500 л., 80 г/м²",
+        "category": "Бумага",
+        "unit": "пач",
+        "stock": 90,
+        "base_price": 799,
+        "description": "Офисная бумага для печати схем и чертежей",
+        "min_stock": 15,
+        "location": "",
+        "reserved": 0
+      },
+      {
+        "sku": "OF-CAR-BK",
+        "name": "Картридж лазерный чёрный (аналог HP 85A)",
+        "category": "Картриджи",
+        "unit": "шт",
+        "stock": 64,
+        "base_price": 2190,
+        "description": "Совместимый картридж, ресурс 1600 страниц",
+        "min_stock": 10,
+        "location": "",
+        "reserved": 0
+      },
+      {
+        "sku": "OF-CAR-CL",
+        "name": "Картридж лазерный цветной (аналог HP 131A)",
+        "category": "Картриджи",
+        "unit": "шт",
+        "stock": 38,
+        "base_price": 2890,
+        "description": "Голубой/пурпурный/жёлтый, ресурс 1800 страниц",
+        "min_stock": 8,
+        "location": "",
+        "reserved": 0
+      },
+      {
+        "sku": "OF-PEN-BL",
+        "name": "Ручка шариковая синяя (уп. 50 шт.)",
+        "category": "Письменные принадлежности",
+        "unit": "упак",
+        "stock": 140,
+        "base_price": 590,
+        "description": "Офисная ручка, синий стержень",
+        "min_stock": 20,
+        "location": "",
+        "reserved": 0
+      },
+      {
+        "sku": "OF-PEN-RD",
+        "name": "Ручка шариковая красная (уп. 50 шт.)",
+        "category": "Письменные принадлежности",
+        "unit": "упак",
+        "stock": 60,
+        "base_price": 620,
+        "description": "Офисная ручка, красный стержень",
+        "min_stock": 10,
+        "location": "",
+        "reserved": 0
+      },
+      {
+        "sku": "OF-MARK",
+        "name": "Маркер текстовый, набор 4 цвета",
+        "category": "Письменные принадлежности",
+        "unit": "набор",
+        "stock": 110,
+        "base_price": 240,
+        "description": "Жёлтый, розовый, зелёный, голубой",
+        "min_stock": 20,
+        "location": "",
+        "reserved": 0
+      },
+      {
+        "sku": "OF-NOTE-A5",
+        "name": "Блокнот А5 на пружине, 80 л.",
+        "category": "Бумага",
+        "unit": "шт",
+        "stock": 180,
+        "base_price": 195,
+        "description": "Клетка, твёрдая обложка",
+        "min_stock": 30,
+        "location": "",
+        "reserved": 0
+      },
+      {
+        "sku": "OF-FOLDER",
+        "name": "Папка-регистратор 75 мм, синяя",
+        "category": "Папки",
+        "unit": "шт",
+        "stock": 260,
+        "base_price": 175,
+        "description": "Формат А4, корешок 75 мм",
+        "min_stock": 40,
+        "location": "",
+        "reserved": 0
+      },
+      {
+        "sku": "OF-FILE",
+        "name": "Файл-вкладыш А4 (уп. 100 шт.)",
+        "category": "Папки",
+        "unit": "упак",
+        "stock": 210,
+        "base_price": 260,
+        "description": "Глянцевый, перфорация",
+        "min_stock": 30,
+        "location": "",
+        "reserved": 0
+      },
+      {
+        "sku": "OF-STAPLER",
+        "name": "Степлер офисный №24/6",
+        "category": "Оргтехника",
+        "unit": "шт",
+        "stock": 75,
+        "base_price": 490,
+        "description": "Металлический корпус, до 20 листов",
+        "min_stock": 12,
+        "location": "",
+        "reserved": 0
+      },
+      {
+        "sku": "OF-STAPLES",
+        "name": "Скобы для степлера №24/6 (уп. 1000 шт.)",
+        "category": "Оргтехника",
+        "unit": "упак",
+        "stock": 300,
+        "base_price": 65,
+        "description": "Оцинкованная сталь",
+        "min_stock": 50,
+        "location": "",
+        "reserved": 0
+      },
+      {
+        "sku": "OF-CALC",
+        "name": "Калькулятор настольный 12 разрядов",
+        "category": "Оргтехника",
+        "unit": "шт",
+        "stock": 48,
+        "base_price": 890,
+        "description": "Двойное питание, большие клавиши",
+        "min_stock": 10,
+        "location": "",
+        "reserved": 0
+      },
+      {
+        "sku": "OF-CLEAN",
+        "name": "Средство для чистки оргтехники, 250 мл",
+        "category": "Уход",
+        "unit": "шт",
+        "stock": 36,
+        "base_price": 350,
+        "description": "Флакон со спреем и салфеткой",
+        "min_stock": 8,
+        "location": "",
+        "reserved": 0
+      },
+      {
+        "sku": "OF-TAPE",
+        "name": "Скотч канцелярский 48 мм × 66 м",
+        "category": "Упаковка",
+        "unit": "шт",
+        "stock": 400,
+        "base_price": 85,
+        "description": "Прозрачный",
+        "min_stock": 60,
+        "location": "",
+        "reserved": 0
+      },
+      {
+        "sku": "OF-CLIP",
+        "name": "Скрепки 28 мм (уп. 100 шт.)",
+        "category": "Письменные принадлежности",
+        "unit": "упак",
+        "stock": 7,
+        "base_price": 45,
+        "description": "Оцинкованная сталь",
+        "min_stock": 20,
+        "location": "",
+        "reserved": 0
+      },
+      {
+        "sku": "OF-BLOCK",
+        "name": "Блок для заметок 76×76 мм",
+        "category": "Бумага",
+        "unit": "шт",
+        "stock": 150,
+        "base_price": 70,
+        "description": "80 листов, клей",
+        "min_stock": 25,
+        "location": "",
+        "reserved": 0
+      }
+    ],
+    "moves": [],
+    "prices": [],
+    "notifications": [
+      {
+        "user_email": "manager@office.demo",
+        "text": "Новый Заказ №1006 от Екатерина Волкова на 3 816 ₽",
+        "read": 0,
+        "hours_ago": 4
+      },
+      {
+        "user_email": "manager@office.demo",
+        "text": "Новый Заказ №1010 от Артём Никитин на 10 280 ₽",
+        "read": 1,
+        "hours_ago": 12
+      },
+      {
+        "user_email": "admin@office.demo",
+        "text": "Заказ №1005 передан в сборку",
+        "read": 0,
+        "hours_ago": 8
+      },
+      {
+        "user_email": "buyer@office.demo",
+        "text": "Статус «Заказ №1005» изменён: Собирается",
+        "read": 0,
+        "hours_ago": 8
+      },
+      {
+        "user_email": "buyer@office.demo",
+        "text": "Статус «Заказ №1004» изменён: Доставляется",
+        "read": 1,
+        "hours_ago": 30
+      },
+      {
+        "user_email": "buyer2@office.demo",
+        "text": "Статус «Заказ №1009» изменён: Принят",
+        "read": 0,
+        "hours_ago": 50
+      }
+    ],
+    "activity": [
+      {
+        "user_email": "buyer@office.demo",
+        "text": "Оформлен Заказ №1006 на сумму 3 816 ₽",
+        "hours_ago": 4
+      },
+      {
+        "user_email": "manager@office.demo",
+        "text": "«Заказ №1006» → Новый",
+        "hours_ago": 4
+      },
+      {
+        "user_email": "manager@office.demo",
+        "text": "«Заказ №1005» → Собирается",
+        "hours_ago": 8
+      },
+      {
+        "user_email": "manager@office.demo",
+        "text": "«Заказ №1004» → Доставляется",
+        "hours_ago": 30
+      },
+      {
+        "user_email": "manager@office.demo",
+        "text": "«Заказ №1009» → Принят",
+        "hours_ago": 50
+      },
+      {
+        "user_email": "admin@office.demo",
+        "text": "Изменена цена: Бумага офисная А4 500 л., 80 г/м² — 399 ₽",
+        "hours_ago": 80
+      },
+      {
+        "user_email": "admin@office.demo",
+        "text": "Добавлен товар «Калькулятор настольный 12 разрядов» (OF-CALC)",
+        "hours_ago": 100
+      }
+    ]
+  }
+}

@@ -1,0 +1,591 @@
+{
+  "slug": "taskboard",
+  "brand": {
+    "title": "TaskBoard",
+    "headline": "Трекер задач с канбан-доской и ролями",
+    "tagline": "Проекты, исполнители, сроки и обсуждения. Демо-версия MVP: руководитель, менеджер и исполнитель — у каждого свои права.",
+    "login_points": [
+      "Канбан с перетаскиванием и список задач с фильтрами",
+      "Проекты, исполнители, приоритеты, сроки и теги",
+      "Комментарии к задачам и уведомления о назначениях",
+      "Импорт задач из выгрузки Битрикс24 (CSV) и экспорт"
+    ],
+    "primary": "#6D28D9",
+    "primaryRgb": "109,40,217",
+    "primaryDark": "#5B21B6",
+    "accent": "#8B5CF6",
+    "logoIcon": "board"
+  },
+  "app": {
+    "title": "TaskBoard · трекер задач",
+    "short": "канбан, проекты, роли",
+    "tagline": "Задачи команды: канбан, сроки и обсуждения",
+    "item_kind": "task",
+    "item_noun": "Задача",
+    "labels": {
+      "dashboard": "Обзор",
+      "board": "Канбан",
+      "list": "Все задачи",
+      "add_item": "Новая задача",
+      "import": "Импорт из Битрикс24"
+    },
+    "features": {
+      "dashboard": true,
+      "board": true,
+      "list": true,
+      "weeks": false,
+      "products": false,
+      "catalog": false,
+      "orders": false,
+      "cart": false,
+      "warehouse": false,
+      "moves": false,
+      "reports": false,
+      "prices": false,
+      "import": true,
+      "team": true,
+      "settings": false
+    },
+    "statuses": [
+      {
+        "id": "backlog",
+        "label": "Бэклог",
+        "color": "#64748b"
+      },
+      {
+        "id": "todo",
+        "label": "К выполнению",
+        "color": "#2563eb"
+      },
+      {
+        "id": "inprogress",
+        "label": "В работе",
+        "color": "#d97706"
+      },
+      {
+        "id": "review",
+        "label": "На проверке",
+        "color": "#7c3aed"
+      },
+      {
+        "id": "done",
+        "label": "Готово",
+        "color": "#16a34a"
+      }
+    ],
+    "priorities": [
+      {
+        "id": "low",
+        "label": "Низкий",
+        "color": "#64748b"
+      },
+      {
+        "id": "medium",
+        "label": "Средний",
+        "color": "#2563eb"
+      },
+      {
+        "id": "high",
+        "label": "Высокий",
+        "color": "#d97706"
+      },
+      {
+        "id": "critical",
+        "label": "Критический",
+        "color": "#dc2626"
+      }
+    ],
+    "cancel_statuses": [],
+    "done_statuses": [
+      "done"
+    ],
+    "dashboard": [
+      "task_stats",
+      "my_tasks",
+      "activity"
+    ],
+    "default_theme": "light",
+    "theme_toggle": true,
+    "board_filters": [
+      "project",
+      "assignee",
+      "priority"
+    ]
+  },
+  "roles": {
+    "admin": {
+      "label": "Руководитель",
+      "can": [
+        "*"
+      ]
+    },
+    "manager": {
+      "label": "Менеджер проектов",
+      "can": [
+        "view.all",
+        "item.create",
+        "item.move",
+        "item.edit",
+        "item.edit.any",
+        "item.delete",
+        "comment",
+        "export"
+      ]
+    },
+    "executor": {
+      "label": "Исполнитель",
+      "can": [
+        "view.all",
+        "item.create",
+        "item.move",
+        "item.edit",
+        "comment",
+        "export"
+      ]
+    }
+  },
+  "demo_accounts": [
+    {
+      "name": "Андрей Смирнов",
+      "email": "admin@taskboard.demo",
+      "password": "demo1234",
+      "role": "admin",
+      "title": "все права"
+    },
+    {
+      "name": "Елена Крылова",
+      "email": "manager@taskboard.demo",
+      "password": "demo1234",
+      "role": "manager",
+      "title": "проекты и задачи"
+    },
+    {
+      "name": "Павел Дорохов",
+      "email": "executor@taskboard.demo",
+      "password": "demo1234",
+      "role": "executor",
+      "title": "свои задачи"
+    }
+  ],
+  "seed": {
+    "users": [
+      {
+        "name": "Андрей Смирнов",
+        "email": "admin@taskboard.demo",
+        "password": "demo1234",
+        "role": "admin",
+        "title": "все права",
+        "color": "#6D28D9"
+      },
+      {
+        "name": "Елена Крылова",
+        "email": "manager@taskboard.demo",
+        "password": "demo1234",
+        "role": "manager",
+        "title": "проекты и задачи",
+        "color": "#2563EB"
+      },
+      {
+        "name": "Павел Дорохов",
+        "email": "executor@taskboard.demo",
+        "password": "demo1234",
+        "role": "executor",
+        "title": "интеграции",
+        "color": "#0D9488"
+      },
+      {
+        "name": "Анна Лебедева",
+        "email": "executor2@taskboard.demo",
+        "password": "demo1234",
+        "role": "executor",
+        "title": "аналитика",
+        "color": "#DB2777"
+      }
+    ],
+    "projects": [
+      {
+        "name": "Переезд с Битрикс24",
+        "description": "Аудит, план миграции и перенос данных",
+        "color": "#6D28D9"
+      },
+      {
+        "name": "Интеграции",
+        "description": "Wazzup, Mango Office, 1С",
+        "color": "#0D9488"
+      },
+      {
+        "name": "Внедрение и обучение",
+        "description": "Регламенты, обучение команды, поддержка",
+        "color": "#D97706"
+      }
+    ],
+    "items": [
+      {
+        "title": "Аудит структуры Битрикс24",
+        "description": "Инвентаризация воронок, полей, бизнес-процессов и пользователей. Результат — карта текущей структуры.",
+        "status": "done",
+        "priority": "high",
+        "project_name": "Переезд с Битрикс24",
+        "assignee_email": "executor2@taskboard.demo",
+        "author_email": "admin@taskboard.demo",
+        "due_in_days": -5,
+        "tags": "аудит, битрикс24",
+        "created_days_ago": 14,
+        "amount": 0
+      },
+      {
+        "title": "План миграции: этапы и ответственные",
+        "description": "Согласовать этапы переезда, сроки и ответственных. План — в прикреплённом документе.",
+        "status": "done",
+        "priority": "high",
+        "project_name": "Переезд с Битрикс24",
+        "assignee_email": "manager@taskboard.demo",
+        "author_email": "admin@taskboard.demo",
+        "due_in_days": -2,
+        "tags": "план, миграция",
+        "created_days_ago": 12,
+        "amount": 0
+      },
+      {
+        "title": "Выгрузить сделки и контрагентов из Битрикс24",
+        "description": "Выгрузить сделки, контрагентов и контакты в CSV. Проверить полноту и дубли по ИНН.",
+        "status": "inprogress",
+        "priority": "critical",
+        "project_name": "Переезд с Битрикс24",
+        "assignee_email": "executor@taskboard.demo",
+        "author_email": "manager@taskboard.demo",
+        "due_in_days": 1,
+        "tags": "выгрузка, csv",
+        "created_days_ago": 6,
+        "amount": 0
+      },
+      {
+        "title": "Сопоставить статусы сделок и воронки",
+        "description": "Составить таблицу соответствия статусов Битрикс24 и колонок канбана. Спорные статусы — на согласование.",
+        "status": "review",
+        "priority": "high",
+        "project_name": "Переезд с Битрикс24",
+        "assignee_email": "executor2@taskboard.demo",
+        "author_email": "manager@taskboard.demo",
+        "due_in_days": 0,
+        "tags": "воронки, статусы",
+        "created_days_ago": 4,
+        "amount": 0
+      },
+      {
+        "title": "Перенести задачи и проекты",
+        "description": "Подготовить выгрузку задач, импортировать в трекер и сверить количество.",
+        "status": "todo",
+        "priority": "high",
+        "project_name": "Переезд с Битрикс24",
+        "assignee_email": "executor@taskboard.demo",
+        "author_email": "manager@taskboard.demo",
+        "due_in_days": 3,
+        "tags": "задачи, csv",
+        "created_days_ago": 3,
+        "amount": 0
+      },
+      {
+        "title": "Проверить перенос контрагентов",
+        "description": "Сверить число контрагентов до и после переноса, выборочно проверить реквизиты.",
+        "status": "todo",
+        "priority": "medium",
+        "project_name": "Переезд с Битрикс24",
+        "assignee_email": "executor2@taskboard.demo",
+        "author_email": "manager@taskboard.demo",
+        "due_in_days": 4,
+        "tags": "контрагенты, сверка",
+        "created_days_ago": 2,
+        "amount": 0
+      },
+      {
+        "title": "Сверить остатки номенклатуры",
+        "description": "После обмена с 1С сверить остатки по ключевым группам товаров.",
+        "status": "backlog",
+        "priority": "medium",
+        "project_name": "Переезд с Битрикс24",
+        "assignee_email": "executor@taskboard.demo",
+        "author_email": "admin@taskboard.demo",
+        "due_in_days": 7,
+        "tags": "номенклатура, 1с",
+        "created_days_ago": 1,
+        "amount": 0
+      },
+      {
+        "title": "Отключить старые бизнес-процессы",
+        "description": "Отключить роботов и бизнес-процессы в Битрикс24 только после двух недель параллельной работы.",
+        "status": "backlog",
+        "priority": "low",
+        "project_name": "Переезд с Битрикс24",
+        "assignee_email": "manager@taskboard.demo",
+        "author_email": "admin@taskboard.demo",
+        "due_in_days": 10,
+        "tags": "битрикс24",
+        "created_days_ago": 1,
+        "amount": 0
+      },
+      {
+        "title": "Настроить Wazzup: мессенджеры в CRM",
+        "description": "Подключить Wazzup к YouGile: входящие сообщения из WhatsApp и Telegram в карточке клиента.",
+        "status": "inprogress",
+        "priority": "high",
+        "project_name": "Интеграции",
+        "assignee_email": "executor@taskboard.demo",
+        "author_email": "admin@taskboard.demo",
+        "due_in_days": 2,
+        "tags": "wazzup, whatsapp",
+        "created_days_ago": 5,
+        "amount": 0
+      },
+      {
+        "title": "Подключить Mango Office: телефония и запись звонков",
+        "description": "Настроить добавочные номера, запись звонков и карточку звонка в задаче.",
+        "status": "todo",
+        "priority": "high",
+        "project_name": "Интеграции",
+        "assignee_email": "executor@taskboard.demo",
+        "author_email": "manager@taskboard.demo",
+        "due_in_days": 5,
+        "tags": "mango, телефония",
+        "created_days_ago": 3,
+        "amount": 0
+      },
+      {
+        "title": "Обмен с 1С: счета и оплаты",
+        "description": "Согласовать формат обмена с бухгалтерией: выставление счетов и статусы оплат.",
+        "status": "backlog",
+        "priority": "critical",
+        "project_name": "Интеграции",
+        "assignee_email": "executor@taskboard.demo",
+        "author_email": "admin@taskboard.demo",
+        "due_in_days": 8,
+        "tags": "1с, обмен",
+        "created_days_ago": 2,
+        "amount": 0
+      },
+      {
+        "title": "Уведомления о новых заявках в Telegram",
+        "description": "Бот присылает заявку в общий чат, ответственный менеджер назначается вручную.",
+        "status": "inprogress",
+        "priority": "medium",
+        "project_name": "Интеграции",
+        "assignee_email": "manager@taskboard.demo",
+        "author_email": "admin@taskboard.demo",
+        "due_in_days": 4,
+        "tags": "telegram, уведомления",
+        "created_days_ago": 2,
+        "amount": 0
+      },
+      {
+        "title": "Проверить права доступа к интеграциям",
+        "description": "Убедиться, что токены и пароли не хранятся в открытой переписке и доступны только ответственным.",
+        "status": "review",
+        "priority": "high",
+        "project_name": "Интеграции",
+        "assignee_email": "executor2@taskboard.demo",
+        "author_email": "admin@taskboard.demo",
+        "due_in_days": 1,
+        "tags": "доступы, безопасность",
+        "created_days_ago": 3,
+        "amount": 0
+      },
+      {
+        "title": "Настроить уведомления о сроках задач",
+        "description": "Напомнить исполнителю за день до дедлайна и руководителю — о просроченных задачах.",
+        "status": "backlog",
+        "priority": "low",
+        "project_name": "Интеграции",
+        "assignee_email": "executor2@taskboard.demo",
+        "author_email": "manager@taskboard.demo",
+        "due_in_days": 10,
+        "tags": "уведомления, сроки",
+        "created_days_ago": 1,
+        "amount": 0
+      },
+      {
+        "title": "Регламент работы в YouGile для менеджеров",
+        "description": "Короткий регламент: как создать задачу, приложить файл, перевести статус и запросить проверку.",
+        "status": "todo",
+        "priority": "medium",
+        "project_name": "Внедрение и обучение",
+        "assignee_email": "executor2@taskboard.demo",
+        "author_email": "manager@taskboard.demo",
+        "due_in_days": 6,
+        "tags": "регламент, обучение",
+        "created_days_ago": 2,
+        "amount": 0
+      },
+      {
+        "title": "Обучить менеджеров: канбан и задачи",
+        "description": "Два практикума по 40 минут: разобрать типовые сценарии работы с канбаном.",
+        "status": "todo",
+        "priority": "medium",
+        "project_name": "Внедрение и обучение",
+        "assignee_email": "manager@taskboard.demo",
+        "author_email": "admin@taskboard.demo",
+        "due_in_days": 9,
+        "tags": "обучение",
+        "created_days_ago": 1,
+        "amount": 0
+      },
+      {
+        "title": "Принять задачи у руководителя",
+        "description": "Руководитель проверил состав задач после переноса: часть формулировок нужно уточнить.",
+        "status": "review",
+        "priority": "high",
+        "project_name": "Внедрение и обучение",
+        "assignee_email": "executor@taskboard.demo",
+        "author_email": "admin@taskboard.demo",
+        "due_in_days": -1,
+        "tags": "приёмка",
+        "created_days_ago": 5,
+        "amount": 0
+      },
+      {
+        "title": "Инструкция по восстановлению доступов",
+        "description": "Короткая инструкция для новых сотрудников: как получить доступ к YouGile и интеграциям.",
+        "status": "backlog",
+        "priority": "medium",
+        "project_name": "Внедрение и обучение",
+        "assignee_email": "executor2@taskboard.demo",
+        "author_email": "admin@taskboard.demo",
+        "due_in_days": 12,
+        "tags": "доступы, инструкция",
+        "created_days_ago": 1,
+        "amount": 0
+      },
+      {
+        "title": "Собрать обратную связь после первой недели",
+        "description": "Опрос менеджеров: что неудобно, какие поля и статусы не хватает.",
+        "status": "backlog",
+        "priority": "low",
+        "project_name": "Внедрение и обучение",
+        "assignee_email": "manager@taskboard.demo",
+        "author_email": "admin@taskboard.demo",
+        "due_in_days": 14,
+        "tags": "обратная связь",
+        "created_days_ago": 1,
+        "amount": 0
+      },
+      {
+        "title": "Проверить импорт задач из CSV",
+        "description": "Импортировать 4 тестовые задачи через CSV и сверить статусы, приоритеты и исполнителей.",
+        "status": "done",
+        "priority": "medium",
+        "project_name": "Переезд с Битрикс24",
+        "assignee_email": "executor@taskboard.demo",
+        "author_email": "manager@taskboard.demo",
+        "due_in_days": -3,
+        "tags": "csv, импорт",
+        "created_days_ago": 7,
+        "amount": 0
+      }
+    ],
+    "comments": [
+      {
+        "item_title": "Выгрузить сделки и контрагентов из Битрикс24",
+        "user_email": "executor@taskboard.demo",
+        "text": "Выгрузил 1 248 сделок и 316 контрагентов. Проверяю дубли по ИНН.",
+        "hours_ago": 5
+      },
+      {
+        "item_title": "Выгрузить сделки и контрагентов из Битрикс24",
+        "user_email": "manager@taskboard.demo",
+        "text": "Дубли по ИНН можно склеить на стороне YouGile — согласовала с руководителем.",
+        "hours_ago": 3
+      },
+      {
+        "item_title": "Настроить Wazzup: мессенджеры в CRM",
+        "user_email": "executor@taskboard.demo",
+        "text": "Тестовый номер подключён: входящие сообщения создают чат в карточке клиента.",
+        "hours_ago": 8
+      },
+      {
+        "item_title": "Настроить Wazzup: мессенджеры в CRM",
+        "user_email": "admin@taskboard.demo",
+        "text": "Отлично. После обеда добавляй второй номер и проверяй уведомления.",
+        "hours_ago": 6
+      },
+      {
+        "item_title": "Сопоставить статусы сделок и воронки",
+        "user_email": "executor2@taskboard.demo",
+        "text": "Готово соответствие по 7 статусам. Спорный только «Отложено» — вынесла в вопрос.",
+        "hours_ago": 2
+      },
+      {
+        "item_title": "Обмен с 1С: счета и оплаты",
+        "user_email": "admin@taskboard.demo",
+        "text": "Уточняю у бухгалтерии формат выгрузки счетов, вернусь с ответом завтра.",
+        "hours_ago": 20
+      }
+    ],
+    "kb": [],
+    "catalog": [],
+    "moves": [],
+    "prices": [],
+    "notifications": [
+      {
+        "user_email": "executor@taskboard.demo",
+        "text": "Вам назначена задача «Выгрузить сделки и контрагентов из Битрикс24»",
+        "read": 1,
+        "hours_ago": 6
+      },
+      {
+        "user_email": "executor@taskboard.demo",
+        "text": "Новый комментарий к «Настроить Wazzup: мессенджеры в CRM»",
+        "read": 0,
+        "hours_ago": 6
+      },
+      {
+        "user_email": "admin@taskboard.demo",
+        "text": "Статус «Сопоставить статусы сделок и воронки» изменён: На проверке",
+        "read": 0,
+        "hours_ago": 2
+      },
+      {
+        "user_email": "manager@taskboard.demo",
+        "text": "Вам назначена задача «План миграции: этапы и ответственные»",
+        "read": 1,
+        "hours_ago": 12
+      },
+      {
+        "user_email": "executor2@taskboard.demo",
+        "text": "Вам назначена задача «Проверить перенос контрагентов»",
+        "read": 0,
+        "hours_ago": 2
+      }
+    ],
+    "activity": [
+      {
+        "user_email": "executor@taskboard.demo",
+        "text": "Комментарий к «Настроить Wazzup: мессенджеры в CRM»",
+        "hours_ago": 8
+      },
+      {
+        "user_email": "executor2@taskboard.demo",
+        "text": "«Сопоставить статусы сделок и воронки» → На проверке",
+        "hours_ago": 2
+      },
+      {
+        "user_email": "executor@taskboard.demo",
+        "text": "«Выгрузить сделки и контрагентов из Битрикс24» → В работе",
+        "hours_ago": 5
+      },
+      {
+        "user_email": "admin@taskboard.demo",
+        "text": "Задача: создана «Обмен с 1С: счета и оплаты»",
+        "hours_ago": 48
+      },
+      {
+        "user_email": "manager@taskboard.demo",
+        "text": "Импортировано записей из CSV: 4",
+        "hours_ago": 70
+      },
+      {
+        "user_email": "executor2@taskboard.demo",
+        "text": "«Аудит структуры Битрикс24» → Готово",
+        "hours_ago": 120
+      }
+    ]
+  }
+}

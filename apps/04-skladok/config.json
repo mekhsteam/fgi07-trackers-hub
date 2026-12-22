@@ -1,0 +1,549 @@
+{
+  "slug": "skladok",
+  "brand": {
+    "title": "СкладОК",
+    "headline": "Поиск товара на складе за пару секунд",
+    "tagline": "Стеллаж и ячейка, живые остатки, брони и полная история перемещений. Демо-версия MVP: кладовщик-администратор, кладовщик и комплектовщик.",
+    "login_points": [
+      "Точное место хранения: стеллаж, ряд, ячейка",
+      "Остатки в реальном времени и быстрый поиск по зоне",
+      "Брони с контролем свободного остатка и списание администратором",
+      "История операций: кто, когда, откуда и куда переместил"
+    ],
+    "primary": "#C2410C",
+    "primaryRgb": "194,65,12",
+    "primaryDark": "#9A3412",
+    "accent": "#FB923C",
+    "logoIcon": "search"
+  },
+  "app": {
+    "title": "СкладОК · поиск по складу",
+    "short": "остатки, брони, ячейки",
+    "tagline": "Где лежит товар, сколько его и кто перемещал",
+    "item_kind": "task",
+    "item_noun": "Операция",
+    "labels": {
+      "dashboard": "Обзор склада",
+      "board": "Канбан",
+      "list": "Список"
+    },
+    "features": {
+      "dashboard": true,
+      "board": false,
+      "list": false,
+      "weeks": false,
+      "products": false,
+      "catalog": false,
+      "orders": false,
+      "cart": false,
+      "warehouse": true,
+      "moves": true,
+      "reports": false,
+      "prices": false,
+      "import": false,
+      "team": true,
+      "settings": false
+    },
+    "statuses": [
+      {
+        "id": "new",
+        "label": "Новый",
+        "color": "#2563eb"
+      }
+    ],
+    "priorities": [
+      {
+        "id": "medium",
+        "label": "Обычный",
+        "color": "#64748b"
+      }
+    ],
+    "cancel_statuses": [],
+    "done_statuses": [],
+    "dashboard": [
+      "warehouse_stats",
+      "low_stock",
+      "recent_moves"
+    ],
+    "default_theme": "light",
+    "theme_toggle": true,
+    "board_filters": []
+  },
+  "roles": {
+    "warehouse_admin": {
+      "label": "Кладовщик-администратор",
+      "can": [
+        "*"
+      ]
+    },
+    "storekeeper": {
+      "label": "Кладовщик",
+      "can": [
+        "view.all",
+        "stock.move",
+        "comment",
+        "export"
+      ]
+    },
+    "picker": {
+      "label": "Комплектовщик",
+      "can": [
+        "view.all",
+        "stock.move",
+        "comment"
+      ]
+    }
+  },
+  "demo_accounts": [
+    {
+      "name": "Виктор Мельников",
+      "email": "admin@skladok.demo",
+      "password": "demo1234",
+      "role": "warehouse_admin",
+      "title": "полный доступ"
+    },
+    {
+      "name": "Олег Тарасов",
+      "email": "keeper@skladok.demo",
+      "password": "demo1234",
+      "role": "storekeeper",
+      "title": "смена, операции"
+    },
+    {
+      "name": "Наталья Гусева",
+      "email": "picker@skladok.demo",
+      "password": "demo1234",
+      "role": "picker",
+      "title": "комплектация"
+    }
+  ],
+  "seed": {
+    "users": [
+      {
+        "name": "Виктор Мельников",
+        "email": "admin@skladok.demo",
+        "password": "demo1234",
+        "role": "warehouse_admin",
+        "title": "полный доступ",
+        "color": "#C2410C"
+      },
+      {
+        "name": "Олег Тарасов",
+        "email": "keeper@skladok.demo",
+        "password": "demo1234",
+        "role": "storekeeper",
+        "title": "смена A",
+        "color": "#2563EB"
+      },
+      {
+        "name": "Наталья Гусева",
+        "email": "picker@skladok.demo",
+        "password": "demo1234",
+        "role": "picker",
+        "title": "комплектация",
+        "color": "#0D9488"
+      },
+      {
+        "name": "Игорь Савельев",
+        "email": "keeper2@skladok.demo",
+        "password": "demo1234",
+        "role": "storekeeper",
+        "title": "зона B",
+        "color": "#7C3AED"
+      }
+    ],
+    "projects": [],
+    "items": [],
+    "comments": [],
+    "kb": [],
+    "catalog": [
+      {
+        "sku": "SKR-4x40",
+        "name": "Саморез 4×40 (уп. 200 шт.)",
+        "category": "Крепёж",
+        "unit": "упак",
+        "stock": 64,
+        "base_price": 210,
+        "location": "A-01-1",
+        "reserved": 0,
+        "min_stock": 10,
+        "description": "Оцинкованный, по дереву"
+      },
+      {
+        "sku": "SKR-5x60",
+        "name": "Саморез 5×60 (уп. 100 шт.)",
+        "category": "Крепёж",
+        "unit": "упак",
+        "stock": 42,
+        "base_price": 260,
+        "location": "A-01-2",
+        "reserved": 5,
+        "min_stock": 10,
+        "description": "Оцинкованный, по дереву"
+      },
+      {
+        "sku": "DWL-6x60",
+        "name": "Дюбель-гвоздь 6×60 (уп. 100 шт.)",
+        "category": "Крепёж",
+        "unit": "упак",
+        "stock": 8,
+        "base_price": 180,
+        "location": "A-02-1",
+        "reserved": 0,
+        "min_stock": 10,
+        "description": "Для бетона и полнотелого кирпича"
+      },
+      {
+        "sku": "ANC-M10",
+        "name": "Анкер клиновой М10×100 (уп. 50 шт.)",
+        "category": "Крепёж",
+        "unit": "упак",
+        "stock": 27,
+        "base_price": 640,
+        "location": "A-02-2",
+        "reserved": 0,
+        "min_stock": 6,
+        "description": "Распорный анкер, сталь"
+      },
+      {
+        "sku": "HNG-35",
+        "name": "Петля мебельная накладная 35 мм",
+        "category": "Фурнитура",
+        "unit": "шт",
+        "stock": 480,
+        "base_price": 45,
+        "location": "A-03-1",
+        "reserved": 20,
+        "min_stock": 100,
+        "description": "Чашка 35 мм, clip-on"
+      },
+      {
+        "sku": "SLD-450",
+        "name": "Направляющая роликовая 450 мм (пара)",
+        "category": "Фурнитура",
+        "unit": "пара",
+        "stock": 96,
+        "base_price": 190,
+        "location": "A-03-2",
+        "reserved": 0,
+        "min_stock": 20,
+        "description": "Выдвижная, нагрузка до 25 кг"
+      },
+      {
+        "sku": "CBL-VVG-3x1.5",
+        "name": "Кабель ВВГнг 3×1,5 (бухта 100 м)",
+        "category": "Кабель",
+        "unit": "бухта",
+        "stock": 22,
+        "base_price": 5400,
+        "location": "B-01-1",
+        "reserved": 2,
+        "min_stock": 5,
+        "description": "Медная жила, ПВХ-изоляция"
+      },
+      {
+        "sku": "CBL-VVG-3x2.5",
+        "name": "Кабель ВВГнг 3×2,5 (бухта 100 м)",
+        "category": "Кабель",
+        "unit": "бухта",
+        "stock": 14,
+        "base_price": 8600,
+        "location": "B-01-2",
+        "reserved": 0,
+        "min_stock": 4,
+        "description": "Медная жила, ПВХ-изоляция"
+      },
+      {
+        "sku": "SCK-16A",
+        "name": "Розетка скрытой установки 16А, белая",
+        "category": "Электрика",
+        "unit": "шт",
+        "stock": 340,
+        "base_price": 210,
+        "location": "B-02-1",
+        "reserved": 40,
+        "min_stock": 80,
+        "description": "С заземлением, 250 В"
+      },
+      {
+        "sku": "SWT-10A",
+        "name": "Выключатель одноклавишный 10А",
+        "category": "Электрика",
+        "unit": "шт",
+        "stock": 12,
+        "base_price": 165,
+        "location": "B-02-2",
+        "reserved": 0,
+        "min_stock": 30,
+        "description": "Скрытой установки, белый"
+      },
+      {
+        "sku": "LMP-LED-10",
+        "name": "Лампа LED 10 Вт E27 4000K",
+        "category": "Электрика",
+        "unit": "шт",
+        "stock": 260,
+        "base_price": 140,
+        "location": "B-03-1",
+        "reserved": 0,
+        "min_stock": 60,
+        "description": "Нейтральный белый свет, 900 лм"
+      },
+      {
+        "sku": "DRL-18V",
+        "name": "Шуруповёрт аккумуляторный 18 В",
+        "category": "Инструмент",
+        "unit": "шт",
+        "stock": 9,
+        "base_price": 7900,
+        "location": "C-01-1",
+        "reserved": 1,
+        "min_stock": 3,
+        "description": "Два аккумулятора, кейс, зарядное устройство"
+      },
+      {
+        "sku": "LVL-600",
+        "name": "Уровень строительный 600 мм",
+        "category": "Инструмент",
+        "unit": "шт",
+        "stock": 31,
+        "base_price": 690,
+        "location": "C-01-2",
+        "reserved": 0,
+        "min_stock": 6,
+        "description": "Алюминиевый корпус, 3 глазка"
+      },
+      {
+        "sku": "RUL-5M",
+        "name": "Рулетка 5 м, корпус 19 мм",
+        "category": "Инструмент",
+        "unit": "шт",
+        "stock": 74,
+        "base_price": 320,
+        "location": "C-02-1",
+        "reserved": 0,
+        "min_stock": 15,
+        "description": "Фиксатор, клипса на ремень"
+      },
+      {
+        "sku": "FLM-48",
+        "name": "Стрейч-плёнка 500 мм, 1,5 кг",
+        "category": "Упаковка",
+        "unit": "рулон",
+        "stock": 58,
+        "base_price": 390,
+        "location": "D-01-1",
+        "reserved": 0,
+        "min_stock": 12,
+        "description": "Паллетная, 17 мкм"
+      },
+      {
+        "sku": "BOX-400",
+        "name": "Короб гофрокартон 400×300×200",
+        "category": "Упаковка",
+        "unit": "шт",
+        "stock": 0,
+        "base_price": 85,
+        "location": "D-01-2",
+        "reserved": 0,
+        "min_stock": 50,
+        "description": "Трёхслойный, марка Т-23"
+      },
+      {
+        "sku": "GLV-KNIT",
+        "name": "Перчатки нитриловые, р. 10 (пара)",
+        "category": "Спецодежда",
+        "unit": "пара",
+        "stock": 190,
+        "base_price": 120,
+        "location": "D-02-1",
+        "reserved": 0,
+        "min_stock": 40,
+        "description": "Обрывки, покрытие ладоней"
+      }
+    ],
+    "moves": [
+      {
+        "sku": "DRL-18V",
+        "kind": "reserve",
+        "qty": 1,
+        "from_loc": "C-01-1",
+        "to_loc": "Бронь",
+        "user_email": "picker@skladok.demo",
+        "note": "Бронь под заказ №1043",
+        "hours_ago": 2
+      },
+      {
+        "sku": "SKR-5x60",
+        "kind": "reserve",
+        "qty": 5,
+        "from_loc": "A-01-2",
+        "to_loc": "Бронь",
+        "user_email": "keeper@skladok.demo",
+        "note": "Бронь под заказ №1042",
+        "hours_ago": 5
+      },
+      {
+        "sku": "SKR-5x60",
+        "kind": "move",
+        "qty": 10,
+        "from_loc": "A-01-3",
+        "to_loc": "A-01-2",
+        "user_email": "keeper@skladok.demo",
+        "note": "Перенос остатка после приёмки",
+        "hours_ago": 8
+      },
+      {
+        "sku": "CBL-VVG-3x1.5",
+        "kind": "reserve",
+        "qty": 2,
+        "from_loc": "B-01-1",
+        "to_loc": "Бронь",
+        "user_email": "keeper2@skladok.demo",
+        "note": "Бронь под заказ №1041",
+        "hours_ago": 12
+      },
+      {
+        "sku": "SCK-16A",
+        "kind": "reserve",
+        "qty": 40,
+        "from_loc": "B-02-1",
+        "to_loc": "Бронь",
+        "user_email": "keeper@skladok.demo",
+        "note": "Бронь под заказ №1040",
+        "hours_ago": 20
+      },
+      {
+        "sku": "CBL-VVG-3x2.5",
+        "kind": "receive",
+        "qty": 24,
+        "from_loc": "Поступление",
+        "to_loc": "B-01-2",
+        "user_email": "keeper@skladok.demo",
+        "note": "Накладная № 4471 от поставщика",
+        "hours_ago": 26
+      },
+      {
+        "sku": "HNG-35",
+        "kind": "reserve",
+        "qty": 20,
+        "from_loc": "A-03-1",
+        "to_loc": "Бронь",
+        "user_email": "picker@skladok.demo",
+        "note": "Бронь под заказ №1039",
+        "hours_ago": 30
+      },
+      {
+        "sku": "SWT-10A",
+        "kind": "writeoff",
+        "qty": 2,
+        "from_loc": "B-02-2",
+        "to_loc": "Списание",
+        "user_email": "admin@skladok.demo",
+        "note": "Бой при приёмке, акт № 12",
+        "hours_ago": 48
+      },
+      {
+        "sku": "LMP-LED-10",
+        "kind": "move",
+        "qty": 30,
+        "from_loc": "B-03-2",
+        "to_loc": "B-03-1",
+        "user_email": "picker@skladok.demo",
+        "note": "Уплотнили хранение после инвентаризации",
+        "hours_ago": 52
+      },
+      {
+        "sku": "BOX-400",
+        "kind": "receive",
+        "qty": 100,
+        "from_loc": "Поступление",
+        "to_loc": "D-01-2",
+        "user_email": "admin@skladok.demo",
+        "note": "Накладная № 4468",
+        "hours_ago": 70
+      },
+      {
+        "sku": "ANC-M10",
+        "kind": "receive",
+        "qty": 15,
+        "from_loc": "Поступление",
+        "to_loc": "A-02-2",
+        "user_email": "keeper2@skladok.demo",
+        "note": "Довоз по накладной № 4465",
+        "hours_ago": 96
+      }
+    ],
+    "prices": [],
+    "notifications": [
+      {
+        "user_email": "admin@skladok.demo",
+        "text": "Склад: «Выключатель одноклавишный 10А» — списан, 2 шт.",
+        "read": 1,
+        "hours_ago": 48
+      },
+      {
+        "user_email": "admin@skladok.demo",
+        "text": "Склад: «Кабель ВВГнг 3×2,5 (бухта 100 м)» — принят на склад, 24 бухта",
+        "read": 0,
+        "hours_ago": 26
+      },
+      {
+        "user_email": "admin@skladok.demo",
+        "text": "Склад: «Лампа LED 10 Вт E27 4000K» — перемещён, 30 шт.",
+        "read": 0,
+        "hours_ago": 52
+      },
+      {
+        "user_email": "keeper@skladok.demo",
+        "text": "Склад: «Саморез 5×60 (уп. 100 шт.)» — забронирован, 5 упак.",
+        "read": 1,
+        "hours_ago": 5
+      },
+      {
+        "user_email": "keeper@skladok.demo",
+        "text": "Низкий остаток: «Дюбель-гвоздь 6×60 (уп. 100 шт.)» — 8 упак. (минимум 10)",
+        "read": 0,
+        "hours_ago": 4
+      },
+      {
+        "user_email": "picker@skladok.demo",
+        "text": "Склад: «Шуруповёрт аккумуляторный 18 В» — забронирован, 1 шт.",
+        "read": 0,
+        "hours_ago": 2
+      }
+    ],
+    "activity": [
+      {
+        "user_email": "picker@skladok.demo",
+        "text": "Товар «Шуруповёрт аккумуляторный 18 В» забронирован: 1 шт.",
+        "hours_ago": 2
+      },
+      {
+        "user_email": "keeper@skladok.demo",
+        "text": "Товар «Саморез 5×60 (уп. 100 шт.)» забронирован: 5 упак.",
+        "hours_ago": 5
+      },
+      {
+        "user_email": "keeper@skladok.demo",
+        "text": "Товар «Саморез 5×60 (уп. 100 шт.)» перемещён: 10 упак.",
+        "hours_ago": 8
+      },
+      {
+        "user_email": "keeper2@skladok.demo",
+        "text": "Товар «Кабель ВВГнг 3×1,5 (бухта 100 м)» забронирован: 2 бухта.",
+        "hours_ago": 12
+      },
+      {
+        "user_email": "keeper@skladok.demo",
+        "text": "Товар «Кабель ВВГнг 3×2,5 (бухта 100 м)» принят на склад: 24 бухта.",
+        "hours_ago": 26
+      },
+      {
+        "user_email": "admin@skladok.demo",
+        "text": "Товар «Выключатель одноклавишный 10А» списан: 2 шт.",
+        "hours_ago": 48
+      }
+    ]
+  }
+}

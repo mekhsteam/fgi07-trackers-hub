@@ -1,0 +1,855 @@
+{
+  "slug": "opt-portal",
+  "brand": {
+    "title": "Вектор-Опт",
+    "headline": "Оптовый портал заказов для постоянных клиентов",
+    "tagline": "Персональный прайс, актуальные остатки и заказ в пару кликов. Демо-версия MVP: войдите как менеджер или как клиент — интерфейс и права разные.",
+    "login_points": [
+      "Персональные цены и скидки для каждого клиента",
+      "Каталог с остатками, поиском и фильтрами по категориям",
+      "Заказ из корзины, история, статусы и счёт на печать",
+      "Админ-панель: клиенты, цены, заявки и команда"
+    ],
+    "primary": "#0F766E",
+    "primaryRgb": "15,118,110",
+    "primaryDark": "#115E59",
+    "accent": "#14B8A6",
+    "logoIcon": "box"
+  },
+  "app": {
+    "title": "Вектор-Опт · B2B-портал",
+    "short": "заказы комплектующих",
+    "tagline": "Каталог, персональные цены и заказы постоянных клиентов",
+    "item_kind": "order",
+    "item_noun": "Заказ",
+    "labels": {
+      "dashboard": "Обзор",
+      "catalog": "Каталог",
+      "orders": "Заказы"
+    },
+    "features": {
+      "dashboard": true,
+      "board": false,
+      "list": false,
+      "weeks": false,
+      "products": false,
+      "catalog": true,
+      "orders": true,
+      "cart": true,
+      "warehouse": false,
+      "moves": false,
+      "reports": false,
+      "prices": true,
+      "import": false,
+      "team": true,
+      "settings": false
+    },
+    "statuses": [
+      {
+        "id": "new",
+        "label": "Новый",
+        "color": "#2563eb"
+      },
+      {
+        "id": "confirmed",
+        "label": "Подтверждён",
+        "color": "#0d9488"
+      },
+      {
+        "id": "assembling",
+        "label": "Комплектуется",
+        "color": "#d97706"
+      },
+      {
+        "id": "shipped",
+        "label": "Отгружен",
+        "color": "#7c3aed"
+      },
+      {
+        "id": "done",
+        "label": "Выполнен",
+        "color": "#16a34a"
+      },
+      {
+        "id": "canceled",
+        "label": "Отменён",
+        "color": "#dc2626"
+      }
+    ],
+    "priorities": [
+      {
+        "id": "medium",
+        "label": "Обычный",
+        "color": "#64748b"
+      }
+    ],
+    "cancel_statuses": [
+      "canceled"
+    ],
+    "done_statuses": [
+      "done"
+    ],
+    "dashboard": [
+      "order_stats",
+      "quick_catalog",
+      "recent_orders",
+      "activity"
+    ],
+    "default_theme": "light",
+    "theme_toggle": true,
+    "board_filters": [],
+    "manager_name": "Сергей Волков",
+    "company": "ООО «Вектор-Опт»"
+  },
+  "roles": {
+    "admin": {
+      "label": "Администратор",
+      "can": [
+        "*"
+      ]
+    },
+    "manager": {
+      "label": "Менеджер",
+      "can": [
+        "view.all",
+        "item.create",
+        "item.move",
+        "item.edit",
+        "item.edit.any",
+        "catalog.manage",
+        "price.manage",
+        "comment",
+        "export"
+      ]
+    },
+    "client": {
+      "label": "Клиент",
+      "can": [
+        "comment"
+      ],
+      "can_order": true
+    }
+  },
+  "demo_accounts": [
+    {
+      "name": "Ольга Крылова",
+      "email": "admin@opt.demo",
+      "password": "demo1234",
+      "role": "admin",
+      "title": "админ-панель"
+    },
+    {
+      "name": "Сергей Волков",
+      "email": "manager@opt.demo",
+      "password": "demo1234",
+      "role": "manager",
+      "title": "заказы и цены"
+    },
+    {
+      "name": "Дмитрий Орлов",
+      "email": "client@opt.demo",
+      "password": "demo1234",
+      "role": "client",
+      "title": "ООО «Стройтех»"
+    }
+  ],
+  "seed": {
+    "users": [
+      {
+        "name": "Ольга Крылова",
+        "email": "admin@opt.demo",
+        "password": "demo1234",
+        "role": "admin",
+        "title": "полный доступ",
+        "color": "#0F766E"
+      },
+      {
+        "name": "Сергей Волков",
+        "email": "manager@opt.demo",
+        "password": "demo1234",
+        "role": "manager",
+        "title": "клиенты и заказы",
+        "color": "#2563EB"
+      },
+      {
+        "name": "Дмитрий Орлов",
+        "email": "client@opt.demo",
+        "password": "demo1234",
+        "role": "client",
+        "title": "снабженец",
+        "color": "#D97706"
+      },
+      {
+        "name": "Марина Белова",
+        "email": "client2@opt.demo",
+        "password": "demo1234",
+        "role": "client",
+        "title": "снабженец",
+        "color": "#DB2777"
+      }
+    ],
+    "projects": [],
+    "items": [
+      {
+        "title": "Заказ №1001",
+        "description": "Доставка на объект: ул. Промышленная, 14. Пропуск заказан.",
+        "status": "done",
+        "priority": "medium",
+        "assignee_email": "manager@opt.demo",
+        "author_email": "client@opt.demo",
+        "client_email": "client@opt.demo",
+        "amount": 15095.0,
+        "created_days_ago": 24,
+        "created_hours_ago": 0,
+        "meta": {
+          "lines": [
+            {
+              "product_id": 1,
+              "sku": "BRG-6204",
+              "name": "Подшипник 6204 (20×47×14)",
+              "unit": "шт",
+              "qty": 20,
+              "price": 168,
+              "sum": 3360
+            },
+            {
+              "product_id": 4,
+              "sku": "BOLT-M8",
+              "name": "Болт М8×40 DIN 933 (уп. 100 шт.)",
+              "unit": "упак",
+              "qty": 5,
+              "price": 355,
+              "sum": 1775
+            },
+            {
+              "product_id": 8,
+              "sku": "CBL-VVG-3x1.5",
+              "name": "Кабель ВВГнг 3×1,5 (бухта 100 м)",
+              "unit": "бухта",
+              "qty": 2,
+              "price": 4980,
+              "sum": 9960
+            }
+          ],
+          "total": 15095.0
+        }
+      },
+      {
+        "title": "Заказ №1002",
+        "description": "Самовывоз со склада, контактное лицо — прораб Сергей.",
+        "status": "done",
+        "priority": "medium",
+        "assignee_email": "manager@opt.demo",
+        "author_email": "client2@opt.demo",
+        "client_email": "client2@opt.demo",
+        "amount": 2932.0,
+        "created_days_ago": 19,
+        "created_hours_ago": 0,
+        "meta": {
+          "lines": [
+            {
+              "product_id": 6,
+              "sku": "WSH-M8",
+              "name": "Шайба М8 DIN 125 (уп. 200 шт.)",
+              "unit": "упак",
+              "qty": 4,
+              "price": 138,
+              "sum": 552
+            },
+            {
+              "product_id": 10,
+              "sku": "TOOL-WR-24",
+              "name": "Набор ключей комбинированных, 12 предметов",
+              "unit": "набор",
+              "qty": 2,
+              "price": 1190,
+              "sum": 2380
+            }
+          ],
+          "total": 2932.0
+        }
+      },
+      {
+        "title": "Заказ №1003",
+        "description": "",
+        "status": "done",
+        "priority": "medium",
+        "assignee_email": "manager@opt.demo",
+        "author_email": "client@opt.demo",
+        "client_email": "client@opt.demo",
+        "amount": 6108.0,
+        "created_days_ago": 12,
+        "created_hours_ago": 0,
+        "meta": {
+          "lines": [
+            {
+              "product_id": 2,
+              "sku": "BRG-6305",
+              "name": "Подшипник 6305 (25×62×17)",
+              "unit": "шт",
+              "qty": 16,
+              "price": 216,
+              "sum": 3456
+            },
+            {
+              "product_id": 5,
+              "sku": "NUT-M8",
+              "name": "Гайка М8 DIN 934 (уп. 100 шт.)",
+              "unit": "упак",
+              "qty": 6,
+              "price": 162,
+              "sum": 972
+            },
+            {
+              "product_id": 12,
+              "sku": "SEAL-40",
+              "name": "Уплотнитель резиновый 40 мм (10 м)",
+              "unit": "упак",
+              "qty": 4,
+              "price": 420,
+              "sum": 1680
+            }
+          ],
+          "total": 6108.0
+        }
+      },
+      {
+        "title": "Заказ №1004",
+        "description": "Отгрузка транспортной компанией, накладная в личном кабинете.",
+        "status": "shipped",
+        "priority": "medium",
+        "assignee_email": "manager@opt.demo",
+        "author_email": "client2@opt.demo",
+        "client_email": "client2@opt.demo",
+        "amount": 11940.0,
+        "created_days_ago": 7,
+        "created_hours_ago": 0,
+        "meta": {
+          "lines": [
+            {
+              "product_id": 9,
+              "sku": "CBL-SHVD-2x0.5",
+              "name": "Кабель ШВД 2×0,5 (бухта 200 м)",
+              "unit": "бухта",
+              "qty": 3,
+              "price": 2880,
+              "sum": 8640
+            },
+            {
+              "product_id": 3,
+              "sku": "BRG-6002",
+              "name": "Подшипник 6002 (15×32×9)",
+              "unit": "шт",
+              "qty": 30,
+              "price": 110,
+              "sum": 3300
+            }
+          ],
+          "total": 11940.0
+        }
+      },
+      {
+        "title": "Заказ №1005",
+        "description": "Счёт оплачен, отгрузка до пятницы.",
+        "status": "assembling",
+        "priority": "medium",
+        "assignee_email": "manager@opt.demo",
+        "author_email": "client@opt.demo",
+        "client_email": "client@opt.demo",
+        "amount": 37700.0,
+        "created_days_ago": 3,
+        "created_hours_ago": 0,
+        "meta": {
+          "lines": [
+            {
+              "product_id": 7,
+              "sku": "CBL-VVG-3x2.5",
+              "name": "Кабель ВВГнг 3×2,5 (бухта 100 м)",
+              "unit": "бухта",
+              "qty": 4,
+              "price": 7950,
+              "sum": 31800
+            },
+            {
+              "product_id": 11,
+              "sku": "TOOL-DRILL",
+              "name": "Дрель ударная 750 Вт",
+              "unit": "шт",
+              "qty": 1,
+              "price": 5900,
+              "sum": 5900
+            }
+          ],
+          "total": 37700.0
+        }
+      },
+      {
+        "title": "Заказ №1006",
+        "description": "",
+        "status": "confirmed",
+        "priority": "medium",
+        "assignee_email": "manager@opt.demo",
+        "author_email": "client2@opt.demo",
+        "client_email": "client2@opt.demo",
+        "amount": 4398.0,
+        "created_days_ago": 2,
+        "created_hours_ago": 0,
+        "meta": {
+          "lines": [
+            {
+              "product_id": 6,
+              "sku": "WSH-M8",
+              "name": "Шайба М8 DIN 125 (уп. 200 шт.)",
+              "unit": "упак",
+              "qty": 6,
+              "price": 138,
+              "sum": 828
+            },
+            {
+              "product_id": 10,
+              "sku": "TOOL-WR-24",
+              "name": "Набор ключей комбинированных, 12 предметов",
+              "unit": "набор",
+              "qty": 3,
+              "price": 1190,
+              "sum": 3570
+            }
+          ],
+          "total": 4398.0
+        }
+      },
+      {
+        "title": "Заказ №1007",
+        "description": "Нужно выставить счёт на ООО «Стройтех».",
+        "status": "new",
+        "priority": "medium",
+        "assignee_email": "manager@opt.demo",
+        "author_email": "client@opt.demo",
+        "client_email": "client@opt.demo",
+        "amount": 12370.0,
+        "created_days_ago": 0,
+        "created_hours_ago": 6,
+        "meta": {
+          "lines": [
+            {
+              "product_id": 1,
+              "sku": "BRG-6204",
+              "name": "Подшипник 6204 (20×47×14)",
+              "unit": "шт",
+              "qty": 40,
+              "price": 168,
+              "sum": 6720
+            },
+            {
+              "product_id": 4,
+              "sku": "BOLT-M8",
+              "name": "Болт М8×40 DIN 933 (уп. 100 шт.)",
+              "unit": "упак",
+              "qty": 10,
+              "price": 355,
+              "sum": 3550
+            },
+            {
+              "product_id": 12,
+              "sku": "SEAL-40",
+              "name": "Уплотнитель резиновый 40 мм (10 м)",
+              "unit": "упак",
+              "qty": 5,
+              "price": 420,
+              "sum": 2100
+            }
+          ],
+          "total": 12370.0
+        }
+      },
+      {
+        "title": "Заказ №1008",
+        "description": "Клиент отменил позицию, заменил на кабель ВВГнг.",
+        "status": "canceled",
+        "priority": "medium",
+        "assignee_email": "manager@opt.demo",
+        "author_email": "client2@opt.demo",
+        "client_email": "client2@opt.demo",
+        "amount": 2880.0,
+        "created_days_ago": 5,
+        "created_hours_ago": 0,
+        "meta": {
+          "lines": [
+            {
+              "product_id": 9,
+              "sku": "CBL-SHVD-2x0.5",
+              "name": "Кабель ШВД 2×0,5 (бухта 200 м)",
+              "unit": "бухта",
+              "qty": 1,
+              "price": 2880,
+              "sum": 2880
+            }
+          ],
+          "total": 2880.0
+        }
+      },
+      {
+        "title": "Заказ №1009",
+        "description": "Догрузка к заказу №1007.",
+        "status": "new",
+        "priority": "medium",
+        "assignee_email": "manager@opt.demo",
+        "author_email": "client@opt.demo",
+        "client_email": "client@opt.demo",
+        "amount": 2976.0,
+        "created_days_ago": 0,
+        "created_hours_ago": 2,
+        "meta": {
+          "lines": [
+            {
+              "product_id": 5,
+              "sku": "NUT-M8",
+              "name": "Гайка М8 DIN 934 (уп. 100 шт.)",
+              "unit": "упак",
+              "qty": 8,
+              "price": 162,
+              "sum": 1296
+            },
+            {
+              "product_id": 1,
+              "sku": "BRG-6204",
+              "name": "Подшипник 6204 (20×47×14)",
+              "unit": "шт",
+              "qty": 10,
+              "price": 168,
+              "sum": 1680
+            }
+          ],
+          "total": 2976.0
+        }
+      }
+    ],
+    "comments": [
+      {
+        "item_title": "Заказ №1005",
+        "user_email": "manager@opt.demo",
+        "text": "Собрали 3 из 4 бухт кабеля, четвёртая приходит завтра утром.",
+        "hours_ago": 20
+      },
+      {
+        "item_title": "Заказ №1005",
+        "user_email": "client@opt.demo",
+        "text": "Хорошо, ждём. Доставка на объект, пропуск действует до пятницы.",
+        "hours_ago": 18
+      },
+      {
+        "item_title": "Заказ №1007",
+        "user_email": "manager@opt.demo",
+        "text": "Принял в работу, проверяю остатки по подшипникам. Счёт выставим сегодня.",
+        "hours_ago": 4
+      },
+      {
+        "item_title": "Заказ №1004",
+        "user_email": "client2@opt.demo",
+        "text": "Подскажите номер транспортной накладной.",
+        "hours_ago": 30
+      },
+      {
+        "item_title": "Заказ №1004",
+        "user_email": "manager@opt.demo",
+        "text": "Накладная в архиве заказов, отправил копию на почту.",
+        "hours_ago": 28
+      }
+    ],
+    "kb": [],
+    "catalog": [
+      {
+        "sku": "BRG-6204",
+        "name": "Подшипник 6204 (20×47×14)",
+        "category": "Подшипники",
+        "unit": "шт",
+        "stock": 420,
+        "base_price": 185,
+        "location": "A-01-1",
+        "min_stock": 50,
+        "description": "Закрытый подшипник, аналог ГОСТ 8338-75",
+        "reserved": 0
+      },
+      {
+        "sku": "BRG-6305",
+        "name": "Подшипник 6305 (25×62×17)",
+        "category": "Подшипники",
+        "unit": "шт",
+        "stock": 260,
+        "base_price": 240,
+        "location": "A-01-2",
+        "min_stock": 40,
+        "description": "Закрытый подшипник, универсальный",
+        "reserved": 0
+      },
+      {
+        "sku": "BRG-6002",
+        "name": "Подшипник 6002 (15×32×9)",
+        "category": "Подшипники",
+        "unit": "шт",
+        "stock": 510,
+        "base_price": 120,
+        "location": "A-01-3",
+        "min_stock": 60,
+        "description": "Малый подшипник для электродвигателей",
+        "reserved": 0
+      },
+      {
+        "sku": "BOLT-M8",
+        "name": "Болт М8×40 DIN 933 (уп. 100 шт.)",
+        "category": "Метизы",
+        "unit": "упак",
+        "stock": 180,
+        "base_price": 390,
+        "location": "B-02-1",
+        "min_stock": 20,
+        "description": "Оцинкованная сталь, класс прочности 8.8",
+        "reserved": 0
+      },
+      {
+        "sku": "NUT-M8",
+        "name": "Гайка М8 DIN 934 (уп. 100 шт.)",
+        "category": "Метизы",
+        "unit": "упак",
+        "stock": 210,
+        "base_price": 180,
+        "location": "B-02-2",
+        "min_stock": 20,
+        "description": "Оцинкованная сталь, класс прочности 8",
+        "reserved": 0
+      },
+      {
+        "sku": "WSH-M8",
+        "name": "Шайба М8 DIN 125 (уп. 200 шт.)",
+        "category": "Метизы",
+        "unit": "упак",
+        "stock": 140,
+        "base_price": 150,
+        "location": "B-02-3",
+        "min_stock": 15,
+        "description": "Плоская шайба, оцинкованная сталь",
+        "reserved": 0
+      },
+      {
+        "sku": "CBL-VVG-3x2.5",
+        "name": "Кабель ВВГнг 3×2,5 (бухта 100 м)",
+        "category": "Кабель",
+        "unit": "бухта",
+        "stock": 38,
+        "base_price": 8600,
+        "location": "C-03-1",
+        "min_stock": 5,
+        "description": "Медная жила, ПВХ-изоляция, ГОСТ",
+        "reserved": 0
+      },
+      {
+        "sku": "CBL-VVG-3x1.5",
+        "name": "Кабель ВВГнг 3×1,5 (бухта 100 м)",
+        "category": "Кабель",
+        "unit": "бухта",
+        "stock": 52,
+        "base_price": 5400,
+        "location": "C-03-2",
+        "min_stock": 5,
+        "description": "Медная жила, ПВХ-изоляция, ГОСТ",
+        "reserved": 0
+      },
+      {
+        "sku": "CBL-SHVD-2x0.5",
+        "name": "Кабель ШВД 2×0,5 (бухта 200 м)",
+        "category": "Кабель",
+        "unit": "бухта",
+        "stock": 24,
+        "base_price": 3100,
+        "location": "C-03-3",
+        "min_stock": 4,
+        "description": "Монтажный провод, витая пара",
+        "reserved": 0
+      },
+      {
+        "sku": "TOOL-WR-24",
+        "name": "Набор ключей комбинированных, 12 предметов",
+        "category": "Инструмент",
+        "unit": "набор",
+        "stock": 46,
+        "base_price": 1250,
+        "location": "D-04-1",
+        "min_stock": 8,
+        "description": "Хромованадиевая сталь, размеры 8–24 мм",
+        "reserved": 0
+      },
+      {
+        "sku": "TOOL-DRILL",
+        "name": "Дрель ударная 750 Вт",
+        "category": "Инструмент",
+        "unit": "шт",
+        "stock": 17,
+        "base_price": 6400,
+        "location": "D-04-2",
+        "min_stock": 4,
+        "description": "Патрон 13 мм, кабель 2,5 м",
+        "reserved": 0
+      },
+      {
+        "sku": "SEAL-40",
+        "name": "Уплотнитель резиновый 40 мм (10 м)",
+        "category": "Расходники",
+        "unit": "упак",
+        "stock": 95,
+        "base_price": 460,
+        "location": "D-04-3",
+        "min_stock": 10,
+        "description": "Самоклеящийся уплотнитель для дверей и люков",
+        "reserved": 0
+      }
+    ],
+    "moves": [],
+    "prices": [
+      {
+        "user_email": "client@opt.demo",
+        "sku": "BRG-6204",
+        "price": 168
+      },
+      {
+        "user_email": "client@opt.demo",
+        "sku": "BRG-6305",
+        "price": 216
+      },
+      {
+        "user_email": "client@opt.demo",
+        "sku": "BOLT-M8",
+        "price": 355
+      },
+      {
+        "user_email": "client@opt.demo",
+        "sku": "NUT-M8",
+        "price": 162
+      },
+      {
+        "user_email": "client@opt.demo",
+        "sku": "CBL-VVG-3x2.5",
+        "price": 7950
+      },
+      {
+        "user_email": "client@opt.demo",
+        "sku": "CBL-VVG-3x1.5",
+        "price": 4980
+      },
+      {
+        "user_email": "client@opt.demo",
+        "sku": "TOOL-WR-24",
+        "price": 1150
+      },
+      {
+        "user_email": "client@opt.demo",
+        "sku": "TOOL-DRILL",
+        "price": 5900
+      },
+      {
+        "user_email": "client@opt.demo",
+        "sku": "SEAL-40",
+        "price": 420
+      },
+      {
+        "user_email": "client2@opt.demo",
+        "sku": "BRG-6002",
+        "price": 110
+      },
+      {
+        "user_email": "client2@opt.demo",
+        "sku": "WSH-M8",
+        "price": 138
+      },
+      {
+        "user_email": "client2@opt.demo",
+        "sku": "CBL-SHVD-2x0.5",
+        "price": 2880
+      },
+      {
+        "user_email": "client2@opt.demo",
+        "sku": "TOOL-WR-24",
+        "price": 1190
+      },
+      {
+        "user_email": "client2@opt.demo",
+        "sku": "SEAL-40",
+        "price": 430
+      }
+    ],
+    "notifications": [
+      {
+        "user_email": "manager@opt.demo",
+        "text": "Новый Заказ №1007 от Дмитрий Орлов на 12 370 ₽",
+        "read": 0,
+        "hours_ago": 6
+      },
+      {
+        "user_email": "manager@opt.demo",
+        "text": "Новый Заказ №1009 от Дмитрий Орлов на 2 976 ₽",
+        "read": 0,
+        "hours_ago": 2
+      },
+      {
+        "user_email": "admin@opt.demo",
+        "text": "Отгрузка по Заказу №1005 запланирована на завтра",
+        "read": 0,
+        "hours_ago": 9
+      },
+      {
+        "user_email": "client@opt.demo",
+        "text": "Статус «Заказ №1005» изменён: Комплектуется",
+        "read": 0,
+        "hours_ago": 22
+      },
+      {
+        "user_email": "client@opt.demo",
+        "text": "Ваш персональный менеджер — Сергей Волков",
+        "read": 1,
+        "hours_ago": 70
+      },
+      {
+        "user_email": "client2@opt.demo",
+        "text": "Статус «Заказ №1004» изменён: Отгружен",
+        "read": 1,
+        "hours_ago": 40
+      }
+    ],
+    "activity": [
+      {
+        "user_email": "client@opt.demo",
+        "text": "Оформлен Заказ №1009 на сумму 2 976 ₽",
+        "hours_ago": 2
+      },
+      {
+        "user_email": "manager@opt.demo",
+        "text": "«Заказ №1006» → Подтверждён",
+        "hours_ago": 12
+      },
+      {
+        "user_email": "client@opt.demo",
+        "text": "Оформлен Заказ №1007 на сумму 12 370 ₽",
+        "hours_ago": 6
+      },
+      {
+        "user_email": "manager@opt.demo",
+        "text": "«Заказ №1005» → Комплектуется",
+        "hours_ago": 22
+      },
+      {
+        "user_email": "manager@opt.demo",
+        "text": "«Заказ №1004» → Отгружен",
+        "hours_ago": 40
+      },
+      {
+        "user_email": "admin@opt.demo",
+        "text": "Изменена цена для ООО «Стройтех»: Подшипник 6204 — 168 ₽",
+        "hours_ago": 50
+      },
+      {
+        "user_email": "admin@opt.demo",
+        "text": "Добавлен товар «Дрель ударная 750 Вт» (TOOL-DRILL)",
+        "hours_ago": 90
+      }
+    ]
+  }
+}

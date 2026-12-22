@@ -1,0 +1,1567 @@
+{
+  "slug": "sales-dashboard",
+  "brand": {
+    "title": "Сводка",
+    "headline": "Дашборд продаж для розничного магазина",
+    "tagline": "Продажи, выручка и рейтинг товаров в одном окне. Демо-версия MVP: два демо-доступа ниже — владелец и посетитель.",
+    "login_points": [
+      "Ключевые метрики недели и месяца с динамикой",
+      "Выручка по дням за 28 дней и разрез по неделям",
+      "Топ товаров по периодам и быстрые продажи",
+      "Тёмная и светлая тема, период и единицы сумм в настройках"
+    ],
+    "primary": "#4F6BFF",
+    "primaryRgb": "79,107,255",
+    "primaryDark": "#3B55E6",
+    "accent": "#22D3EE",
+    "logoIcon": "chart"
+  },
+  "app": {
+    "title": "Сводка · Дашборд продаж",
+    "short": "учёт продаж и аналитика",
+    "tagline": "Продажи, выручка и товары за последние недели",
+    "item_kind": "sale",
+    "item_noun": "Продажа",
+    "labels": {
+      "dashboard": "Обзор",
+      "list": "Все продажи",
+      "add_item": "Добавить продажу"
+    },
+    "features": {
+      "dashboard": true,
+      "board": false,
+      "list": true,
+      "weeks": true,
+      "products": true,
+      "catalog": false,
+      "orders": false,
+      "cart": false,
+      "warehouse": false,
+      "moves": false,
+      "reports": false,
+      "prices": false,
+      "import": false,
+      "team": false,
+      "settings": true
+    },
+    "statuses": [
+      {
+        "id": "done",
+        "label": "Продажа",
+        "color": "#16a34a"
+      }
+    ],
+    "priorities": [],
+    "cancel_statuses": [],
+    "done_statuses": [
+      "done"
+    ],
+    "dashboard": [
+      "sales_metrics",
+      "revenue_chart",
+      "top_products_week",
+      "recent_sales",
+      "activity"
+    ],
+    "default_period": 28,
+    "period_options": [
+      7,
+      14,
+      28,
+      56
+    ],
+    "default_theme": "dark",
+    "theme_toggle": true,
+    "board_filters": []
+  },
+  "roles": {
+    "owner": {
+      "label": "Владелец",
+      "can": [
+        "*"
+      ]
+    },
+    "visitor": {
+      "label": "Посетитель",
+      "can": [
+        "view.all"
+      ]
+    }
+  },
+  "demo_accounts": [
+    {
+      "name": "Алексей Ковалёв",
+      "email": "owner@sales.demo",
+      "password": "demo1234",
+      "role": "owner",
+      "title": "добавление продаж и настройки"
+    },
+    {
+      "name": "Ирина Соколова",
+      "email": "visitor@sales.demo",
+      "password": "demo1234",
+      "role": "visitor",
+      "title": "только чтение"
+    }
+  ],
+  "seed": {
+    "users": [
+      {
+        "name": "Алексей Ковалёв",
+        "email": "owner@sales.demo",
+        "password": "demo1234",
+        "role": "owner",
+        "title": "полный доступ",
+        "color": "#4F6BFF"
+      },
+      {
+        "name": "Ирина Соколова",
+        "email": "visitor@sales.demo",
+        "password": "demo1234",
+        "role": "visitor",
+        "title": "только чтение",
+        "color": "#0D9488"
+      }
+    ],
+    "projects": [],
+    "items": [
+      {
+        "title": "Картридж лазерный цветной × 1",
+        "description": "Оплата картой",
+        "status": "done",
+        "priority": "medium",
+        "amount": 3200,
+        "created_days_ago": 0.1,
+        "days_ago": 0,
+        "meta": {
+          "product": "Картридж лазерный цветной",
+          "category": "Картриджи",
+          "qty": 1,
+          "price": 3200,
+          "note": ""
+        }
+      },
+      {
+        "title": "Средство для чистки оргтехники × 3",
+        "description": "Со скидкой 5%",
+        "status": "done",
+        "priority": "medium",
+        "amount": 1140,
+        "created_days_ago": 0.1,
+        "days_ago": 0,
+        "meta": {
+          "product": "Средство для чистки оргтехники",
+          "category": "Уход",
+          "qty": 3,
+          "price": 380,
+          "note": ""
+        }
+      },
+      {
+        "title": "Папка-регистратор 75 мм × 1",
+        "description": "Розничный покупатель",
+        "status": "done",
+        "priority": "medium",
+        "amount": 190,
+        "created_days_ago": 0.1,
+        "days_ago": 0,
+        "meta": {
+          "product": "Папка-регистратор 75 мм",
+          "category": "Папки",
+          "qty": 1,
+          "price": 190,
+          "note": ""
+        }
+      },
+      {
+        "title": "Степлер офисный №24/6 × 1",
+        "description": "",
+        "status": "done",
+        "priority": "medium",
+        "amount": 540,
+        "created_days_ago": 1.1,
+        "days_ago": 1,
+        "meta": {
+          "product": "Степлер офисный №24/6",
+          "category": "Оргтехника",
+          "qty": 1,
+          "price": 540,
+          "note": ""
+        }
+      },
+      {
+        "title": "Папка-регистратор 75 мм × 5",
+        "description": "",
+        "status": "done",
+        "priority": "medium",
+        "amount": 950,
+        "created_days_ago": 1.1,
+        "days_ago": 1,
+        "meta": {
+          "product": "Папка-регистратор 75 мм",
+          "category": "Папки",
+          "qty": 5,
+          "price": 190,
+          "note": ""
+        }
+      },
+      {
+        "title": "Бумага А3 500 л. × 4",
+        "description": "Со скидкой 5%",
+        "status": "done",
+        "priority": "medium",
+        "amount": 3120,
+        "created_days_ago": 2.1,
+        "days_ago": 2,
+        "meta": {
+          "product": "Бумага А3 500 л.",
+          "category": "Бумага",
+          "qty": 4,
+          "price": 780,
+          "note": ""
+        }
+      },
+      {
+        "title": "Степлер офисный №24/6 × 5",
+        "description": "Розничный покупатель",
+        "status": "done",
+        "priority": "medium",
+        "amount": 2700,
+        "created_days_ago": 2.1,
+        "days_ago": 2,
+        "meta": {
+          "product": "Степлер офисный №24/6",
+          "category": "Оргтехника",
+          "qty": 5,
+          "price": 540,
+          "note": ""
+        }
+      },
+      {
+        "title": "Бумага А3 500 л. × 4",
+        "description": "Корпоративный заказ",
+        "status": "done",
+        "priority": "medium",
+        "amount": 3120,
+        "created_days_ago": 3.1,
+        "days_ago": 3,
+        "meta": {
+          "product": "Бумага А3 500 л.",
+          "category": "Бумага",
+          "qty": 4,
+          "price": 780,
+          "note": ""
+        }
+      },
+      {
+        "title": "Бумага А4 500 л. × 1",
+        "description": "Корпоративный заказ",
+        "status": "done",
+        "priority": "medium",
+        "amount": 420,
+        "created_days_ago": 4.1,
+        "days_ago": 4,
+        "meta": {
+          "product": "Бумага А4 500 л.",
+          "category": "Бумага",
+          "qty": 1,
+          "price": 420,
+          "note": ""
+        }
+      },
+      {
+        "title": "Бумага А3 500 л. × 3",
+        "description": "Оплата картой",
+        "status": "done",
+        "priority": "medium",
+        "amount": 2223.0,
+        "created_days_ago": 5.1,
+        "days_ago": 5,
+        "meta": {
+          "product": "Бумага А3 500 л.",
+          "category": "Бумага",
+          "qty": 3,
+          "price": 741.0,
+          "note": ""
+        }
+      },
+      {
+        "title": "Папка-регистратор 75 мм × 1",
+        "description": "Корпоративный заказ",
+        "status": "done",
+        "priority": "medium",
+        "amount": 180.5,
+        "created_days_ago": 6.1,
+        "days_ago": 6,
+        "meta": {
+          "product": "Папка-регистратор 75 мм",
+          "category": "Папки",
+          "qty": 1,
+          "price": 180.5,
+          "note": ""
+        }
+      },
+      {
+        "title": "Средство для чистки оргтехники × 1",
+        "description": "",
+        "status": "done",
+        "priority": "medium",
+        "amount": 380,
+        "created_days_ago": 6.1,
+        "days_ago": 6,
+        "meta": {
+          "product": "Средство для чистки оргтехники",
+          "category": "Уход",
+          "qty": 1,
+          "price": 380,
+          "note": ""
+        }
+      },
+      {
+        "title": "Бумага А4 500 л. × 1",
+        "description": "",
+        "status": "done",
+        "priority": "medium",
+        "amount": 420,
+        "created_days_ago": 7.1,
+        "days_ago": 7,
+        "meta": {
+          "product": "Бумага А4 500 л.",
+          "category": "Бумага",
+          "qty": 1,
+          "price": 420,
+          "note": ""
+        }
+      },
+      {
+        "title": "Средство для чистки оргтехники × 2",
+        "description": "",
+        "status": "done",
+        "priority": "medium",
+        "amount": 722.0,
+        "created_days_ago": 7.1,
+        "days_ago": 7,
+        "meta": {
+          "product": "Средство для чистки оргтехники",
+          "category": "Уход",
+          "qty": 2,
+          "price": 361.0,
+          "note": ""
+        }
+      },
+      {
+        "title": "Бумага А4 500 л. × 3",
+        "description": "Оплата картой",
+        "status": "done",
+        "priority": "medium",
+        "amount": 1260,
+        "created_days_ago": 8.1,
+        "days_ago": 8,
+        "meta": {
+          "product": "Бумага А4 500 л.",
+          "category": "Бумага",
+          "qty": 3,
+          "price": 420,
+          "note": ""
+        }
+      },
+      {
+        "title": "Степлер офисный №24/6 × 2",
+        "description": "",
+        "status": "done",
+        "priority": "medium",
+        "amount": 1026.0,
+        "created_days_ago": 9.1,
+        "days_ago": 9,
+        "meta": {
+          "product": "Степлер офисный №24/6",
+          "category": "Оргтехника",
+          "qty": 2,
+          "price": 513.0,
+          "note": ""
+        }
+      },
+      {
+        "title": "Папка-регистратор 75 мм × 3",
+        "description": "Оплата картой",
+        "status": "done",
+        "priority": "medium",
+        "amount": 541.5,
+        "created_days_ago": 10.1,
+        "days_ago": 10,
+        "meta": {
+          "product": "Папка-регистратор 75 мм",
+          "category": "Папки",
+          "qty": 3,
+          "price": 180.5,
+          "note": ""
+        }
+      },
+      {
+        "title": "Картридж лазерный цветной × 4",
+        "description": "Оплата картой",
+        "status": "done",
+        "priority": "medium",
+        "amount": 12800,
+        "created_days_ago": 11.1,
+        "days_ago": 11,
+        "meta": {
+          "product": "Картридж лазерный цветной",
+          "category": "Картриджи",
+          "qty": 4,
+          "price": 3200,
+          "note": ""
+        }
+      },
+      {
+        "title": "Картридж лазерный чёрный × 2",
+        "description": "",
+        "status": "done",
+        "priority": "medium",
+        "amount": 4900,
+        "created_days_ago": 12.1,
+        "days_ago": 12,
+        "meta": {
+          "product": "Картридж лазерный чёрный",
+          "category": "Картриджи",
+          "qty": 2,
+          "price": 2450,
+          "note": ""
+        }
+      },
+      {
+        "title": "Картридж лазерный чёрный × 2",
+        "description": "Корпоративный заказ",
+        "status": "done",
+        "priority": "medium",
+        "amount": 4900,
+        "created_days_ago": 13.1,
+        "days_ago": 13,
+        "meta": {
+          "product": "Картридж лазерный чёрный",
+          "category": "Картриджи",
+          "qty": 2,
+          "price": 2450,
+          "note": ""
+        }
+      },
+      {
+        "title": "Картридж лазерный чёрный × 5",
+        "description": "",
+        "status": "done",
+        "priority": "medium",
+        "amount": 12250,
+        "created_days_ago": 13.1,
+        "days_ago": 13,
+        "meta": {
+          "product": "Картридж лазерный чёрный",
+          "category": "Картриджи",
+          "qty": 5,
+          "price": 2450,
+          "note": ""
+        }
+      },
+      {
+        "title": "Папка-регистратор 75 мм × 5",
+        "description": "",
+        "status": "done",
+        "priority": "medium",
+        "amount": 950,
+        "created_days_ago": 14.1,
+        "days_ago": 14,
+        "meta": {
+          "product": "Папка-регистратор 75 мм",
+          "category": "Папки",
+          "qty": 5,
+          "price": 190,
+          "note": ""
+        }
+      },
+      {
+        "title": "Блокнот А5 на пружине × 5",
+        "description": "Оплата картой",
+        "status": "done",
+        "priority": "medium",
+        "amount": 1050,
+        "created_days_ago": 15.1,
+        "days_ago": 15,
+        "meta": {
+          "product": "Блокнот А5 на пружине",
+          "category": "Бумага",
+          "qty": 5,
+          "price": 210,
+          "note": ""
+        }
+      },
+      {
+        "title": "Блокнот А5 на пружине × 1",
+        "description": "Корпоративный заказ",
+        "status": "done",
+        "priority": "medium",
+        "amount": 210,
+        "created_days_ago": 16.1,
+        "days_ago": 16,
+        "meta": {
+          "product": "Блокнот А5 на пружине",
+          "category": "Бумага",
+          "qty": 1,
+          "price": 210,
+          "note": ""
+        }
+      },
+      {
+        "title": "Скотч канцелярский 48 мм × 2",
+        "description": "Оплата картой",
+        "status": "done",
+        "priority": "medium",
+        "amount": 190,
+        "created_days_ago": 16.1,
+        "days_ago": 16,
+        "meta": {
+          "product": "Скотч канцелярский 48 мм",
+          "category": "Упаковка",
+          "qty": 2,
+          "price": 95,
+          "note": ""
+        }
+      },
+      {
+        "title": "Блокнот А5 на пружине × 2",
+        "description": "Розничный покупатель",
+        "status": "done",
+        "priority": "medium",
+        "amount": 420,
+        "created_days_ago": 17.1,
+        "days_ago": 17,
+        "meta": {
+          "product": "Блокнот А5 на пружине",
+          "category": "Бумага",
+          "qty": 2,
+          "price": 210,
+          "note": ""
+        }
+      },
+      {
+        "title": "Картридж лазерный чёрный × 2",
+        "description": "",
+        "status": "done",
+        "priority": "medium",
+        "amount": 4900,
+        "created_days_ago": 17.1,
+        "days_ago": 17,
+        "meta": {
+          "product": "Картридж лазерный чёрный",
+          "category": "Картриджи",
+          "qty": 2,
+          "price": 2450,
+          "note": ""
+        }
+      },
+      {
+        "title": "Бумага А3 500 л. × 2",
+        "description": "",
+        "status": "done",
+        "priority": "medium",
+        "amount": 1560,
+        "created_days_ago": 18.1,
+        "days_ago": 18,
+        "meta": {
+          "product": "Бумага А3 500 л.",
+          "category": "Бумага",
+          "qty": 2,
+          "price": 780,
+          "note": ""
+        }
+      },
+      {
+        "title": "Скотч канцелярский 48 мм × 1",
+        "description": "Корпоративный заказ",
+        "status": "done",
+        "priority": "medium",
+        "amount": 95,
+        "created_days_ago": 18.1,
+        "days_ago": 18,
+        "meta": {
+          "product": "Скотч канцелярский 48 мм",
+          "category": "Упаковка",
+          "qty": 1,
+          "price": 95,
+          "note": ""
+        }
+      },
+      {
+        "title": "Картридж лазерный цветной × 1",
+        "description": "Розничный покупатель",
+        "status": "done",
+        "priority": "medium",
+        "amount": 3200,
+        "created_days_ago": 19.1,
+        "days_ago": 19,
+        "meta": {
+          "product": "Картридж лазерный цветной",
+          "category": "Картриджи",
+          "qty": 1,
+          "price": 3200,
+          "note": ""
+        }
+      },
+      {
+        "title": "Средство для чистки оргтехники × 1",
+        "description": "Корпоративный заказ",
+        "status": "done",
+        "priority": "medium",
+        "amount": 380,
+        "created_days_ago": 19.1,
+        "days_ago": 19,
+        "meta": {
+          "product": "Средство для чистки оргтехники",
+          "category": "Уход",
+          "qty": 1,
+          "price": 380,
+          "note": ""
+        }
+      },
+      {
+        "title": "Скотч канцелярский 48 мм × 2",
+        "description": "Розничный покупатель",
+        "status": "done",
+        "priority": "medium",
+        "amount": 190,
+        "created_days_ago": 20.1,
+        "days_ago": 20,
+        "meta": {
+          "product": "Скотч канцелярский 48 мм",
+          "category": "Упаковка",
+          "qty": 2,
+          "price": 95,
+          "note": ""
+        }
+      },
+      {
+        "title": "Ручка шариковая синяя (уп. 50 шт.) × 1",
+        "description": "Оплата картой",
+        "status": "done",
+        "priority": "medium",
+        "amount": 650,
+        "created_days_ago": 20.1,
+        "days_ago": 20,
+        "meta": {
+          "product": "Ручка шариковая синяя (уп. 50 шт.)",
+          "category": "Письменные принадлежности",
+          "qty": 1,
+          "price": 650,
+          "note": ""
+        }
+      },
+      {
+        "title": "Бумага А3 500 л. × 4",
+        "description": "Со скидкой 5%",
+        "status": "done",
+        "priority": "medium",
+        "amount": 3120,
+        "created_days_ago": 21.1,
+        "days_ago": 21,
+        "meta": {
+          "product": "Бумага А3 500 л.",
+          "category": "Бумага",
+          "qty": 4,
+          "price": 780,
+          "note": ""
+        }
+      },
+      {
+        "title": "Картридж лазерный чёрный × 1",
+        "description": "",
+        "status": "done",
+        "priority": "medium",
+        "amount": 2450,
+        "created_days_ago": 22.1,
+        "days_ago": 22,
+        "meta": {
+          "product": "Картридж лазерный чёрный",
+          "category": "Картриджи",
+          "qty": 1,
+          "price": 2450,
+          "note": ""
+        }
+      },
+      {
+        "title": "Блокнот А5 на пружине × 2",
+        "description": "",
+        "status": "done",
+        "priority": "medium",
+        "amount": 420,
+        "created_days_ago": 22.1,
+        "days_ago": 22,
+        "meta": {
+          "product": "Блокнот А5 на пружине",
+          "category": "Бумага",
+          "qty": 2,
+          "price": 210,
+          "note": ""
+        }
+      },
+      {
+        "title": "Скотч канцелярский 48 мм × 4",
+        "description": "Корпоративный заказ",
+        "status": "done",
+        "priority": "medium",
+        "amount": 380,
+        "created_days_ago": 23.1,
+        "days_ago": 23,
+        "meta": {
+          "product": "Скотч канцелярский 48 мм",
+          "category": "Упаковка",
+          "qty": 4,
+          "price": 95,
+          "note": ""
+        }
+      },
+      {
+        "title": "Скотч канцелярский 48 мм × 4",
+        "description": "Оплата картой",
+        "status": "done",
+        "priority": "medium",
+        "amount": 361.0,
+        "created_days_ago": 24.1,
+        "days_ago": 24,
+        "meta": {
+          "product": "Скотч канцелярский 48 мм",
+          "category": "Упаковка",
+          "qty": 4,
+          "price": 90.25,
+          "note": ""
+        }
+      },
+      {
+        "title": "Ручка шариковая синяя (уп. 50 шт.) × 1",
+        "description": "",
+        "status": "done",
+        "priority": "medium",
+        "amount": 650,
+        "created_days_ago": 25.1,
+        "days_ago": 25,
+        "meta": {
+          "product": "Ручка шариковая синяя (уп. 50 шт.)",
+          "category": "Письменные принадлежности",
+          "qty": 1,
+          "price": 650,
+          "note": ""
+        }
+      },
+      {
+        "title": "Ручка шариковая синяя (уп. 50 шт.) × 2",
+        "description": "Оплата картой",
+        "status": "done",
+        "priority": "medium",
+        "amount": 1235.0,
+        "created_days_ago": 25.1,
+        "days_ago": 25,
+        "meta": {
+          "product": "Ручка шариковая синяя (уп. 50 шт.)",
+          "category": "Письменные принадлежности",
+          "qty": 2,
+          "price": 617.5,
+          "note": ""
+        }
+      },
+      {
+        "title": "Скотч канцелярский 48 мм × 2",
+        "description": "Оплата картой",
+        "status": "done",
+        "priority": "medium",
+        "amount": 190,
+        "created_days_ago": 25.1,
+        "days_ago": 25,
+        "meta": {
+          "product": "Скотч канцелярский 48 мм",
+          "category": "Упаковка",
+          "qty": 2,
+          "price": 95,
+          "note": ""
+        }
+      },
+      {
+        "title": "Скотч канцелярский 48 мм × 5",
+        "description": "Со скидкой 5%",
+        "status": "done",
+        "priority": "medium",
+        "amount": 475,
+        "created_days_ago": 26.1,
+        "days_ago": 26,
+        "meta": {
+          "product": "Скотч канцелярский 48 мм",
+          "category": "Упаковка",
+          "qty": 5,
+          "price": 95,
+          "note": ""
+        }
+      },
+      {
+        "title": "Бумага А4 500 л. × 2",
+        "description": "Розничный покупатель",
+        "status": "done",
+        "priority": "medium",
+        "amount": 840,
+        "created_days_ago": 26.1,
+        "days_ago": 26,
+        "meta": {
+          "product": "Бумага А4 500 л.",
+          "category": "Бумага",
+          "qty": 2,
+          "price": 420,
+          "note": ""
+        }
+      },
+      {
+        "title": "Блокнот А5 на пружине × 4",
+        "description": "Со скидкой 5%",
+        "status": "done",
+        "priority": "medium",
+        "amount": 798.0,
+        "created_days_ago": 27.1,
+        "days_ago": 27,
+        "meta": {
+          "product": "Блокнот А5 на пружине",
+          "category": "Бумага",
+          "qty": 4,
+          "price": 199.5,
+          "note": ""
+        }
+      },
+      {
+        "title": "Картридж лазерный чёрный × 3",
+        "description": "Оплата картой",
+        "status": "done",
+        "priority": "medium",
+        "amount": 6982.5,
+        "created_days_ago": 27.1,
+        "days_ago": 27,
+        "meta": {
+          "product": "Картридж лазерный чёрный",
+          "category": "Картриджи",
+          "qty": 3,
+          "price": 2327.5,
+          "note": ""
+        }
+      },
+      {
+        "title": "Степлер офисный №24/6 × 5",
+        "description": "Корпоративный заказ",
+        "status": "done",
+        "priority": "medium",
+        "amount": 2700,
+        "created_days_ago": 28.1,
+        "days_ago": 28,
+        "meta": {
+          "product": "Степлер офисный №24/6",
+          "category": "Оргтехника",
+          "qty": 5,
+          "price": 540,
+          "note": ""
+        }
+      },
+      {
+        "title": "Бумага А3 500 л. × 2",
+        "description": "Со скидкой 5%",
+        "status": "done",
+        "priority": "medium",
+        "amount": 1560,
+        "created_days_ago": 28.1,
+        "days_ago": 28,
+        "meta": {
+          "product": "Бумага А3 500 л.",
+          "category": "Бумага",
+          "qty": 2,
+          "price": 780,
+          "note": ""
+        }
+      },
+      {
+        "title": "Картридж лазерный чёрный × 2",
+        "description": "Оплата картой",
+        "status": "done",
+        "priority": "medium",
+        "amount": 4655.0,
+        "created_days_ago": 29.1,
+        "days_ago": 29,
+        "meta": {
+          "product": "Картридж лазерный чёрный",
+          "category": "Картриджи",
+          "qty": 2,
+          "price": 2327.5,
+          "note": ""
+        }
+      },
+      {
+        "title": "Блокнот А5 на пружине × 5",
+        "description": "",
+        "status": "done",
+        "priority": "medium",
+        "amount": 1050,
+        "created_days_ago": 30.1,
+        "days_ago": 30,
+        "meta": {
+          "product": "Блокнот А5 на пружине",
+          "category": "Бумага",
+          "qty": 5,
+          "price": 210,
+          "note": ""
+        }
+      },
+      {
+        "title": "Папка-регистратор 75 мм × 2",
+        "description": "Со скидкой 5%",
+        "status": "done",
+        "priority": "medium",
+        "amount": 361.0,
+        "created_days_ago": 30.1,
+        "days_ago": 30,
+        "meta": {
+          "product": "Папка-регистратор 75 мм",
+          "category": "Папки",
+          "qty": 2,
+          "price": 180.5,
+          "note": ""
+        }
+      },
+      {
+        "title": "Ручка шариковая синяя (уп. 50 шт.) × 2",
+        "description": "Розничный покупатель",
+        "status": "done",
+        "priority": "medium",
+        "amount": 1235.0,
+        "created_days_ago": 31.1,
+        "days_ago": 31,
+        "meta": {
+          "product": "Ручка шариковая синяя (уп. 50 шт.)",
+          "category": "Письменные принадлежности",
+          "qty": 2,
+          "price": 617.5,
+          "note": ""
+        }
+      },
+      {
+        "title": "Средство для чистки оргтехники × 4",
+        "description": "Со скидкой 5%",
+        "status": "done",
+        "priority": "medium",
+        "amount": 1520,
+        "created_days_ago": 31.1,
+        "days_ago": 31,
+        "meta": {
+          "product": "Средство для чистки оргтехники",
+          "category": "Уход",
+          "qty": 4,
+          "price": 380,
+          "note": ""
+        }
+      },
+      {
+        "title": "Степлер офисный №24/6 × 3",
+        "description": "Корпоративный заказ",
+        "status": "done",
+        "priority": "medium",
+        "amount": 1620,
+        "created_days_ago": 32.1,
+        "days_ago": 32,
+        "meta": {
+          "product": "Степлер офисный №24/6",
+          "category": "Оргтехника",
+          "qty": 3,
+          "price": 540,
+          "note": ""
+        }
+      },
+      {
+        "title": "Скотч канцелярский 48 мм × 5",
+        "description": "Корпоративный заказ",
+        "status": "done",
+        "priority": "medium",
+        "amount": 475,
+        "created_days_ago": 33.1,
+        "days_ago": 33,
+        "meta": {
+          "product": "Скотч канцелярский 48 мм",
+          "category": "Упаковка",
+          "qty": 5,
+          "price": 95,
+          "note": ""
+        }
+      },
+      {
+        "title": "Ручка шариковая синяя (уп. 50 шт.) × 5",
+        "description": "Со скидкой 5%",
+        "status": "done",
+        "priority": "medium",
+        "amount": 3087.5,
+        "created_days_ago": 34.1,
+        "days_ago": 34,
+        "meta": {
+          "product": "Ручка шариковая синяя (уп. 50 шт.)",
+          "category": "Письменные принадлежности",
+          "qty": 5,
+          "price": 617.5,
+          "note": ""
+        }
+      },
+      {
+        "title": "Папка-регистратор 75 мм × 1",
+        "description": "Розничный покупатель",
+        "status": "done",
+        "priority": "medium",
+        "amount": 190,
+        "created_days_ago": 35.1,
+        "days_ago": 35,
+        "meta": {
+          "product": "Папка-регистратор 75 мм",
+          "category": "Папки",
+          "qty": 1,
+          "price": 190,
+          "note": ""
+        }
+      },
+      {
+        "title": "Степлер офисный №24/6 × 2",
+        "description": "Корпоративный заказ",
+        "status": "done",
+        "priority": "medium",
+        "amount": 1080,
+        "created_days_ago": 35.1,
+        "days_ago": 35,
+        "meta": {
+          "product": "Степлер офисный №24/6",
+          "category": "Оргтехника",
+          "qty": 2,
+          "price": 540,
+          "note": ""
+        }
+      },
+      {
+        "title": "Средство для чистки оргтехники × 5",
+        "description": "Розничный покупатель",
+        "status": "done",
+        "priority": "medium",
+        "amount": 1805.0,
+        "created_days_ago": 37.1,
+        "days_ago": 37,
+        "meta": {
+          "product": "Средство для чистки оргтехники",
+          "category": "Уход",
+          "qty": 5,
+          "price": 361.0,
+          "note": ""
+        }
+      },
+      {
+        "title": "Картридж лазерный цветной × 1",
+        "description": "Корпоративный заказ",
+        "status": "done",
+        "priority": "medium",
+        "amount": 3200,
+        "created_days_ago": 39.1,
+        "days_ago": 39,
+        "meta": {
+          "product": "Картридж лазерный цветной",
+          "category": "Картриджи",
+          "qty": 1,
+          "price": 3200,
+          "note": ""
+        }
+      },
+      {
+        "title": "Блокнот А5 на пружине × 3",
+        "description": "Корпоративный заказ",
+        "status": "done",
+        "priority": "medium",
+        "amount": 630,
+        "created_days_ago": 40.1,
+        "days_ago": 40,
+        "meta": {
+          "product": "Блокнот А5 на пружине",
+          "category": "Бумага",
+          "qty": 3,
+          "price": 210,
+          "note": ""
+        }
+      },
+      {
+        "title": "Картридж лазерный цветной × 2",
+        "description": "Розничный покупатель",
+        "status": "done",
+        "priority": "medium",
+        "amount": 6400,
+        "created_days_ago": 40.1,
+        "days_ago": 40,
+        "meta": {
+          "product": "Картридж лазерный цветной",
+          "category": "Картриджи",
+          "qty": 2,
+          "price": 3200,
+          "note": ""
+        }
+      },
+      {
+        "title": "Бумага А3 500 л. × 3",
+        "description": "Корпоративный заказ",
+        "status": "done",
+        "priority": "medium",
+        "amount": 2340,
+        "created_days_ago": 41.1,
+        "days_ago": 41,
+        "meta": {
+          "product": "Бумага А3 500 л.",
+          "category": "Бумага",
+          "qty": 3,
+          "price": 780,
+          "note": ""
+        }
+      },
+      {
+        "title": "Средство для чистки оргтехники × 2",
+        "description": "Со скидкой 5%",
+        "status": "done",
+        "priority": "medium",
+        "amount": 722.0,
+        "created_days_ago": 42.1,
+        "days_ago": 42,
+        "meta": {
+          "product": "Средство для чистки оргтехники",
+          "category": "Уход",
+          "qty": 2,
+          "price": 361.0,
+          "note": ""
+        }
+      },
+      {
+        "title": "Бумага А3 500 л. × 5",
+        "description": "",
+        "status": "done",
+        "priority": "medium",
+        "amount": 3900,
+        "created_days_ago": 43.1,
+        "days_ago": 43,
+        "meta": {
+          "product": "Бумага А3 500 л.",
+          "category": "Бумага",
+          "qty": 5,
+          "price": 780,
+          "note": ""
+        }
+      },
+      {
+        "title": "Скотч канцелярский 48 мм × 3",
+        "description": "",
+        "status": "done",
+        "priority": "medium",
+        "amount": 285,
+        "created_days_ago": 43.1,
+        "days_ago": 43,
+        "meta": {
+          "product": "Скотч канцелярский 48 мм",
+          "category": "Упаковка",
+          "qty": 3,
+          "price": 95,
+          "note": ""
+        }
+      },
+      {
+        "title": "Степлер офисный №24/6 × 3",
+        "description": "Со скидкой 5%",
+        "status": "done",
+        "priority": "medium",
+        "amount": 1620,
+        "created_days_ago": 44.1,
+        "days_ago": 44,
+        "meta": {
+          "product": "Степлер офисный №24/6",
+          "category": "Оргтехника",
+          "qty": 3,
+          "price": 540,
+          "note": ""
+        }
+      },
+      {
+        "title": "Скотч канцелярский 48 мм × 2",
+        "description": "Со скидкой 5%",
+        "status": "done",
+        "priority": "medium",
+        "amount": 190,
+        "created_days_ago": 45.1,
+        "days_ago": 45,
+        "meta": {
+          "product": "Скотч канцелярский 48 мм",
+          "category": "Упаковка",
+          "qty": 2,
+          "price": 95,
+          "note": ""
+        }
+      },
+      {
+        "title": "Картридж лазерный чёрный × 1",
+        "description": "Розничный покупатель",
+        "status": "done",
+        "priority": "medium",
+        "amount": 2450,
+        "created_days_ago": 47.1,
+        "days_ago": 47,
+        "meta": {
+          "product": "Картридж лазерный чёрный",
+          "category": "Картриджи",
+          "qty": 1,
+          "price": 2450,
+          "note": ""
+        }
+      },
+      {
+        "title": "Бумага А3 500 л. × 2",
+        "description": "Розничный покупатель",
+        "status": "done",
+        "priority": "medium",
+        "amount": 1560,
+        "created_days_ago": 47.1,
+        "days_ago": 47,
+        "meta": {
+          "product": "Бумага А3 500 л.",
+          "category": "Бумага",
+          "qty": 2,
+          "price": 780,
+          "note": ""
+        }
+      },
+      {
+        "title": "Средство для чистки оргтехники × 5",
+        "description": "",
+        "status": "done",
+        "priority": "medium",
+        "amount": 1900,
+        "created_days_ago": 48.1,
+        "days_ago": 48,
+        "meta": {
+          "product": "Средство для чистки оргтехники",
+          "category": "Уход",
+          "qty": 5,
+          "price": 380,
+          "note": ""
+        }
+      },
+      {
+        "title": "Ручка шариковая синяя (уп. 50 шт.) × 1",
+        "description": "",
+        "status": "done",
+        "priority": "medium",
+        "amount": 650,
+        "created_days_ago": 49.1,
+        "days_ago": 49,
+        "meta": {
+          "product": "Ручка шариковая синяя (уп. 50 шт.)",
+          "category": "Письменные принадлежности",
+          "qty": 1,
+          "price": 650,
+          "note": ""
+        }
+      },
+      {
+        "title": "Картридж лазерный чёрный × 3",
+        "description": "Оплата картой",
+        "status": "done",
+        "priority": "medium",
+        "amount": 7350,
+        "created_days_ago": 49.1,
+        "days_ago": 49,
+        "meta": {
+          "product": "Картридж лазерный чёрный",
+          "category": "Картриджи",
+          "qty": 3,
+          "price": 2450,
+          "note": ""
+        }
+      },
+      {
+        "title": "Средство для чистки оргтехники × 1",
+        "description": "",
+        "status": "done",
+        "priority": "medium",
+        "amount": 380,
+        "created_days_ago": 50.1,
+        "days_ago": 50,
+        "meta": {
+          "product": "Средство для чистки оргтехники",
+          "category": "Уход",
+          "qty": 1,
+          "price": 380,
+          "note": ""
+        }
+      },
+      {
+        "title": "Папка-регистратор 75 мм × 2",
+        "description": "",
+        "status": "done",
+        "priority": "medium",
+        "amount": 380,
+        "created_days_ago": 51.1,
+        "days_ago": 51,
+        "meta": {
+          "product": "Папка-регистратор 75 мм",
+          "category": "Папки",
+          "qty": 2,
+          "price": 190,
+          "note": ""
+        }
+      },
+      {
+        "title": "Скотч канцелярский 48 мм × 1",
+        "description": "Розничный покупатель",
+        "status": "done",
+        "priority": "medium",
+        "amount": 95,
+        "created_days_ago": 51.1,
+        "days_ago": 51,
+        "meta": {
+          "product": "Скотч канцелярский 48 мм",
+          "category": "Упаковка",
+          "qty": 1,
+          "price": 95,
+          "note": ""
+        }
+      },
+      {
+        "title": "Блокнот А5 на пружине × 2",
+        "description": "Оплата картой",
+        "status": "done",
+        "priority": "medium",
+        "amount": 399.0,
+        "created_days_ago": 52.1,
+        "days_ago": 52,
+        "meta": {
+          "product": "Блокнот А5 на пружине",
+          "category": "Бумага",
+          "qty": 2,
+          "price": 199.5,
+          "note": ""
+        }
+      },
+      {
+        "title": "Блокнот А5 на пружине × 2",
+        "description": "Корпоративный заказ",
+        "status": "done",
+        "priority": "medium",
+        "amount": 420,
+        "created_days_ago": 53.1,
+        "days_ago": 53,
+        "meta": {
+          "product": "Блокнот А5 на пружине",
+          "category": "Бумага",
+          "qty": 2,
+          "price": 210,
+          "note": ""
+        }
+      },
+      {
+        "title": "Картридж лазерный цветной × 1",
+        "description": "Корпоративный заказ",
+        "status": "done",
+        "priority": "medium",
+        "amount": 3200,
+        "created_days_ago": 53.1,
+        "days_ago": 53,
+        "meta": {
+          "product": "Картридж лазерный цветной",
+          "category": "Картриджи",
+          "qty": 1,
+          "price": 3200,
+          "note": ""
+        }
+      },
+      {
+        "title": "Степлер офисный №24/6 × 1",
+        "description": "Со скидкой 5%",
+        "status": "done",
+        "priority": "medium",
+        "amount": 540,
+        "created_days_ago": 54.1,
+        "days_ago": 54,
+        "meta": {
+          "product": "Степлер офисный №24/6",
+          "category": "Оргтехника",
+          "qty": 1,
+          "price": 540,
+          "note": ""
+        }
+      }
+    ],
+    "comments": [],
+    "kb": [],
+    "catalog": [
+      {
+        "sku": "PAP-A4",
+        "name": "Бумага А4 500 л.",
+        "category": "Бумага",
+        "unit": "пач",
+        "stock": 240,
+        "base_price": 420,
+        "description": "Офисная бумага 80 г/м², 500 листов",
+        "location": "",
+        "reserved": 0,
+        "min_stock": 0
+      },
+      {
+        "sku": "PAP-A3",
+        "name": "Бумага А3 500 л.",
+        "category": "Бумага",
+        "unit": "пач",
+        "stock": 60,
+        "base_price": 780,
+        "description": "Офисная бумага 80 г/м², 500 листов",
+        "location": "",
+        "reserved": 0,
+        "min_stock": 0
+      },
+      {
+        "sku": "INK-BK",
+        "name": "Картридж лазерный чёрный",
+        "category": "Картриджи",
+        "unit": "шт",
+        "stock": 34,
+        "base_price": 2450,
+        "description": "Совместимый картридж для лазерных принтеров",
+        "location": "",
+        "reserved": 0,
+        "min_stock": 0
+      },
+      {
+        "sku": "INK-CL",
+        "name": "Картридж лазерный цветной",
+        "category": "Картриджи",
+        "unit": "шт",
+        "stock": 18,
+        "base_price": 3200,
+        "description": "Цветной картридж, голубой/пурпурный/жёлтый",
+        "location": "",
+        "reserved": 0,
+        "min_stock": 0
+      },
+      {
+        "sku": "PEN-BL",
+        "name": "Ручка шариковая синяя (уп. 50 шт.)",
+        "category": "Письменные принадлежности",
+        "unit": "упак",
+        "stock": 120,
+        "base_price": 650,
+        "description": "Офисная ручка, синий стержень",
+        "location": "",
+        "reserved": 0,
+        "min_stock": 0
+      },
+      {
+        "sku": "NOTE-A5",
+        "name": "Блокнот А5 на пружине",
+        "category": "Бумага",
+        "unit": "шт",
+        "stock": 85,
+        "base_price": 210,
+        "description": "80 листов в клетку, твёрдая обложка",
+        "location": "",
+        "reserved": 0,
+        "min_stock": 0
+      },
+      {
+        "sku": "FOLDER",
+        "name": "Папка-регистратор 75 мм",
+        "category": "Папки",
+        "unit": "шт",
+        "stock": 150,
+        "base_price": 190,
+        "description": "Формат А4, корешок 75 мм",
+        "location": "",
+        "reserved": 0,
+        "min_stock": 0
+      },
+      {
+        "sku": "STAPLER",
+        "name": "Степлер офисный №24/6",
+        "category": "Оргтехника",
+        "unit": "шт",
+        "stock": 42,
+        "base_price": 540,
+        "description": "Металлический корпус, до 20 листов",
+        "location": "",
+        "reserved": 0,
+        "min_stock": 0
+      },
+      {
+        "sku": "CLEANER",
+        "name": "Средство для чистки оргтехники",
+        "category": "Уход",
+        "unit": "шт",
+        "stock": 27,
+        "base_price": 380,
+        "description": "Флакон 250 мл с салфеткой",
+        "location": "",
+        "reserved": 0,
+        "min_stock": 0
+      },
+      {
+        "sku": "TAPE",
+        "name": "Скотч канцелярский 48 мм",
+        "category": "Упаковка",
+        "unit": "шт",
+        "stock": 310,
+        "base_price": 95,
+        "description": "Прозрачный, 66 м",
+        "location": "",
+        "reserved": 0,
+        "min_stock": 0
+      }
+    ],
+    "moves": [],
+    "prices": [],
+    "notifications": [
+      {
+        "user_email": "owner@sales.demo",
+        "text": "Неделя закрыта: выручка выросла к предыдущей неделе",
+        "read": 0,
+        "hours_ago": 3
+      },
+      {
+        "user_email": "owner@sales.demo",
+        "text": "Остатки по категории «Картриджи» опустились ниже 20 шт.",
+        "read": 1,
+        "hours_ago": 26
+      },
+      {
+        "user_email": "visitor@sales.demo",
+        "text": "Вам открыт доступ к дашборду в режиме «только чтение»",
+        "read": 1,
+        "hours_ago": 40
+      }
+    ],
+    "activity": [
+      {
+        "user_email": "owner@sales.demo",
+        "text": "Добавлена продажа «Бумага А4 500 л.» — 3 пач.",
+        "hours_ago": 2
+      },
+      {
+        "user_email": "owner@sales.demo",
+        "text": "Изменён период отображения: 4 недели",
+        "hours_ago": 20
+      },
+      {
+        "user_email": "visitor@sales.demo",
+        "text": "Выполнен вход: Ирина Соколова (Посетитель)",
+        "hours_ago": 28
+      },
+      {
+        "user_email": "owner@sales.demo",
+        "text": "Добавлена продажа «Картридж лазерный чёрный» — 1 шт.",
+        "hours_ago": 30
+      },
+      {
+        "user_email": "owner@sales.demo",
+        "text": "Изменены единицы сумм: рубли",
+        "hours_ago": 50
+      }
+    ]
+  }
+}
